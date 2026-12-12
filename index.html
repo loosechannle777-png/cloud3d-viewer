@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>เมฆฝน 3 มิติ บริเวณประเทศไทย</title>
+<meta name="claude:search" content="แผนที่ประเทศไทยแบบโต้ตอบ แสดงคู่ข้อมูลเรดาร์ตรวจฝน GPM DPR กับยอดเมฆจาก MODIS 73 คู่ บริเวณประเทศไทยและทะเลรอบ ปี 2566–2568 คลิกคู่บนแผนที่หรือในรายการเพื่อเปิดฉากเมฆฝนสามมิติที่หมุนได้รอบตัวและซูมได้ พร้อมเวลา ชื่อไฟล์ต้นทาง มุมมองของดาวเทียม และภาพตัวอย่าง พื้นสีน้ำเงินเข้ม เอคโคสีรุ้งแบบ turbo คล้ายเว็บสำรวจข้อมูลดาวเทียมหรือ data explorer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a2540'/%3E%3Cpath d='M7 21h18M10 21v-5M14 21v-9M18 21v-7M22 21v-3' stroke='%238fd3ff' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&family=IBM+Plex+Sans+Thai:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0e2f52;--bg3:#123a63;--ink:#f4f8fc;--mute:#a9c3dc;--sky:#8fd3ff;--pink:#ff5c8a;--line:rgba(143,211,255,.22);
+--n:#8fd3ff;--c:#ffd166;--s:#7ee0a1;font-synthesis:none}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","IBM Plex Sans Thai","Leelawadee UI",Tahoma,sans-serif;overflow-x:clip}
+a{color:var(--sky)}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-size:.86em;color:var(--sky)}
+h1{font-weight:300;font-size:clamp(30px,4.4vw,50px);line-height:1.22;margin:.2em 0 .45em;max-width:21em}
+h1 b{font-weight:600;color:var(--sky)}
+h2{font-weight:600;font-size:20px;line-height:1.3;margin:0}
+h3{font-weight:600;font-size:17px;margin:1.4em 0 .3em}
+p{margin:.4em 0}
+.kicker{color:var(--mute);margin:0;padding-top:22px;font-size:14px}
+header{background:linear-gradient(180deg,#071b30 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px 26px;padding-bottom:22px}
+.fig b{display:block;font-size:30px;font-weight:300;line-height:1.15;color:#fff;font-variant-numeric:tabular-nums}
+.fig b em{font-style:normal;color:var(--pink)}
+.fig span{color:var(--mute);font-size:14px}
+.explore{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;margin:18px auto 8px;align-items:start}
+@media(min-width:901px) and (min-height:860px){.v3d{position:sticky;top:12px}}
+@media(max-width:900px){.explore{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px}
+.head{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;justify-content:space-between;margin-bottom:8px}
+.head p{color:var(--mute);font-size:14px;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button,.tools button{min-height:36px;padding:4px 12px;border-radius:18px;border:1px solid var(--line);background:var(--bg3);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.chips button[aria-pressed=true],.tools button[aria-pressed=true]{background:var(--sky);color:#06213d;border-color:var(--sky)}
+#map{display:block;width:100%;height:auto;aspect-ratio:1/1.25;max-height:640px;background:#08203a;border-radius:8px;touch-action:manipulation}
+#map .sw{fill:none;stroke-width:1.2;opacity:.5;cursor:pointer}
+#map .sw:hover{opacity:1;stroke-width:2.4}
+#map .sw.on{opacity:1;stroke:var(--pink);stroke-width:2.6;fill:rgba(255,92,138,.14)}
+.maplegend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin:8px 0}
+.maplegend i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:4px;vertical-align:middle}
+.list{max-height:330px;overflow-y:auto;border-top:1px solid var(--line);margin-top:6px}
+.list table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.list th{position:sticky;top:0;background:var(--bg2);color:var(--mute);font-weight:400;text-align:left;padding:6px 6px;border-bottom:1px solid var(--line)}
+.list td{padding:6px;border-bottom:1px solid rgba(143,211,255,.08);white-space:nowrap}
+.list tr.row{cursor:pointer}.list tr.row:hover td{background:rgba(143,211,255,.08)}
+.list tr.on td{background:rgba(255,92,138,.18)}
+.list td.num{text-align:right}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.stage{position:relative;width:100%;aspect-ratio:16/11;min-height:320px;background:radial-gradient(120% 90% at 50% 0%,#164a7a 0%,#0b2744 60%,#081d33 100%);border-radius:8px;overflow:hidden;touch-action:none}
+.stage canvas{display:block;width:100%;height:100%}
+.hud{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);font-size:12.5px;line-height:1.45;color:#d6e6f5;pointer-events:none;background:rgba(6,22,40,.78);border-radius:6px;padding:3px 8px}
+.compass{position:absolute;right:12px;top:12px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(8,29,51,.7);pointer-events:none}
+.compass svg{width:100%;height:100%}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink);background:rgba(8,29,51,.55);font-size:15px}
+.loading[hidden]{display:none}
+.pick{position:absolute;left:10px;top:10px;max-width:min(330px,70%);background:rgba(6,22,40,.92);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.5}
+.pick[hidden]{display:none}
+.pick b{color:var(--sky);font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:10px;font-size:14px}
+.tools label{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:2px 10px;border-radius:18px;border:1px solid var(--line);background:var(--bg3);cursor:pointer}
+.tools label i{display:inline-block;width:12px;height:12px;border-radius:3px}
+.tools input[type=checkbox]{width:18px;height:18px;accent-color:var(--sky)}
+.tools .rng{display:inline-flex;align-items:center;gap:8px;padding:0 4px}
+.tools input[type=range]{width:120px;accent-color:var(--pink)}
+.tools select{font:inherit;font-size:16px;background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:8px;min-height:36px;padding:2px 8px}
+.cbar{display:flex;height:12px;border-radius:3px;overflow:hidden;margin-top:10px}
+.cbar span{flex:1}
+.cbl{display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.detail{margin:14px auto}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:4px 26px;margin:10px 0}
+.facts div{padding:8px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mute);font-size:13px}
+.facts dd{margin:2px 0 0;font-size:15px}
+.share{display:flex;height:26px;border-radius:5px;overflow:hidden;margin:8px 0 4px;background:var(--bg3)}
+.share span{display:grid;place-items:center;font-size:12px;color:#06213d;white-space:nowrap;overflow:hidden}
+.sharekey{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute)}
+.sharekey i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+figure{margin:14px 0}
+figure img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+figcaption{color:var(--mute);font-size:14px;margin-top:6px}
+.pics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:4px 30px}
+.explain,.sources{margin:26px auto}
+.explain p,.explain li,.sources li{max-width:70ch}
+.sources li{margin:.35em 0}
+.note{color:var(--mute);font-size:14px}
+.err{position:fixed;left:8px;right:8px;bottom:8px;background:#5a1024;color:#fff;padding:8px 12px;border-radius:8px;font-size:14px;z-index:9}
+.err[hidden]{display:none}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:18px 0 30px;margin-top:20px}
+@media(max-width:600px){h1{font-size:28px}.fig b{font-size:24px}.tools input[type=range]{width:96px}}
+@media(max-width:480px){.list table{font-size:13px}.list td,.list th{padding:6px 3px}}
+@media(max-width:600px){.stage{aspect-ratio:1/1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.171.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.171.0/examples/jsm/"}}</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">โครงงานฟิสิกส์ระดับปริญญาตรี · เรดาร์ GPM DPR × ดาวเทียม MODIS · บริเวณประเทศไทยและทะเลรอบ พ.ศ. 2566–2568</p>
+    <h1>ยอดเมฆที่ดาวเทียม MODIS เห็น อยู่สูงกว่ายอดฝนที่เรดาร์ GPM DPR เห็น เฉลี่ย <b id="h-gap">5.4 กม.</b></h1>
+    <div class="figs">
+      <div class="fig"><b id="f-gap">+5.44 กม.</b><span id="f-ci">ช่วงเชื่อมั่น 95%: +4.64 ถึง +6.18 กม. (สุ่มทั้งวงโคจร GPM)</span></div>
+      <div class="fig"><b id="f-n">32,508</b><span id="f-np">เซลล์ที่จับคู่ได้ นับรอยเท้าละครั้ง จาก 67 คู่ภาพใน 40 วงโคจร GPM (ทั้งหมด 73 คู่)</span></div>
+      <div class="fig"><b id="f-r">r = 0.42</b><span id="f-rt">สหสัมพันธ์ระหว่างยอดเมฆกับยอดเอคโค 18 dBZ · ช่วงเชื่อมั่น 95%: 0.36–0.47</span></div>
+      <div class="fig"><b id="f-meas"><em>18–26%</em></b><span id="f-meas-t">ของปริมาตรเมฆทั้งชุดที่ DPR วัดได้จริง (นับที่ 18 หรือ 12 dBZ) ที่เหลือเติมหรือประมาณจาก MODIS</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="explore">
+    <div class="panel">
+      <div class="head"><h2>แผนที่ 73 คู่ภาพ</h2><p>แตะแนวสแกนบนแผนที่ หรือเลือกจากรายการ</p></div>
+      <div class="chips" id="filters" role="group" aria-label="กรองคู่ภาพ"></div>
+      <svg id="map" role="img" aria-label="แผนที่ประเทศไทย แสดงแนวสแกนของเรดาร์ GPM ทั้ง 73 คู่ และจุดศึกษา 3 จุด"></svg>
+      <div class="maplegend" id="maplegend"></div>
+      <div class="list" id="list"></div>
+    </div>
+    <div class="panel v3d">
+      <div class="head"><h2 id="v-title">ฉาก 3 มิติ</h2><p id="v-sub">ลากเพื่อหมุนรอบตัว · หมุนล้อหรือถ่างสองนิ้วเพื่อซูม · คลิกขวาหรือลากสองนิ้วเพื่อเลื่อน</p></div>
+      <div class="stage" id="stage">
+        <canvas id="c3d" aria-label="ฉากสามมิติของเมฆฝนจากข้อมูลเรดาร์และดาวเทียม"></canvas>
+        <div class="compass" aria-hidden="true"><svg viewBox="-23 -23 46 46"><g id="needle"><path d="M0-17 L6 3 L0 0 L-6 3Z" fill="#ff5c8a"/><path d="M0 17 L6-3 L0 0 L-6-3Z" fill="#8fd3ff" opacity=".5"/><text x="0" y="-8" font-size="0" fill="#fff">N</text></g><text id="nlab" x="0" y="0" text-anchor="middle" dominant-baseline="middle" font-size="9" fill="#fff">N</text></svg></div>
+        <div class="pick" id="pick" hidden></div>
+        <div class="loading" id="loading">กำลังโหลด…</div>
+        <div class="hud" id="hud"></div>
+      </div>
+      <div class="tools" id="tools">
+        <label><input type="checkbox" id="L-echo" checked><i style="background:linear-gradient(90deg,#30123b,#28bceb,#a4fc3c,#fb8022,#7a0403)"></i>เรดาร์ DPR (วัดจริง)</label>
+        <label><input type="checkbox" id="L-top" checked><i style="background:linear-gradient(90deg,#6f8aa6,#fff)"></i>ยอดเมฆ MODIS</label>
+        <label><input type="checkbox" id="L-inf" checked><i style="background:rgba(255,255,255,.45)"></i>ชั้นที่ประมาณ</label>
+        <label><input type="checkbox" id="L-only"><i style="background:#c9d6e8"></i>เมฆที่ MODIS เห็นอย่างเดียว</label>
+        <label><input type="checkbox" id="L-base" checked><i style="background:#9aa7b4"></i>ฐานเมฆ (ERA5)</label>
+        <label><input type="checkbox" id="L-blind"><i style="background:#6c7a88"></i>ช่วงที่ DPR มองไม่เห็น</label>
+        <label><input type="checkbox" id="L-gap"><i style="background:#41b6c4"></i>เส้นช่องว่าง</label>
+        <label><input type="checkbox" id="L-ground" checked><i style="background:#3d6b4f"></i>พื้นและแผนที่</label>
+        <span class="rng">เกณฑ์ <select id="thr" aria-label="เกณฑ์ค่าสะท้อนขั้นต่ำ"><option value="12">≥ 12 dBZ</option><option value="15">≥ 15 dBZ</option><option value="18" selected>≥ 18 dBZ</option><option value="24">≥ 24 dBZ</option><option value="30">≥ 30 dBZ</option><option value="36">≥ 36 dBZ</option></select></span>
+        <span class="rng"><label for="ve" style="border:0;background:none;padding:0">แกนตั้ง ×<output id="veo">4</output></label><input type="range" id="ve" min="1" max="10" step="1" value="4"></span>
+        <span class="rng"><label style="border:0;background:none;padding:0"><input type="checkbox" id="cut">ผ่าครึ่ง</label><input type="range" id="cutp" min="0" max="100" value="50" aria-label="ตำแหน่งระนาบผ่า"></span>
+        <button type="button" id="b-tilt">มุมเฉียง</button>
+        <button type="button" id="b-top">มองจากบน</button>
+        <button type="button" id="b-side">มองด้านข้าง</button>
+        <button type="button" id="b-rot" aria-pressed="false">หมุนอัตโนมัติ</button>
+        <button type="button" id="b-full">เต็มจอ</button>
+      </div>
+      <div class="cbar" id="cbar" aria-hidden="true"></div>
+      <div class="cbl"><span>12</span><span>ค่าสะท้อน DPR (dBZ) สีละ 3 dB</span><span>48</span></div>
+    </div>
+  </section>
+
+  <section class="detail panel" id="detail" aria-live="polite"><p class="note">กำลังโหลดข้อมูลคู่ภาพ…</p></section>
+
+  <section class="explain">
+    <h2>อ่านภาพอย่างไร</h2>
+    <div class="cols">
+      <div>
+        <h3>DPR คืออะไร</h3>
+        <p>DPR (Dual-frequency Precipitation Radar) คือเรดาร์ตรวจฝนสองความถี่ ย่าน Ku 13.6 GHz (KuPR) และ Ka 35.5 GHz (KaPR) บนดาวเทียม GPM Core Observatory ของ NASA และ JAXA ซึ่งขึ้นสู่วงโคจรเมื่อเดือนกุมภาพันธ์ 2557 เรดาร์ส่องลงมาตรง ๆ แล้วกวาดไปด้านข้าง 49 ลำคลื่น (ray) ต่อหนึ่งแถว (scan) ลำคลื่นแต่ละลำกว้างราว 5 กม. บนพื้น ค่าสะท้อนเก็บทุก 125 ม. ตามแนวลำคลื่น ที่ความละเอียดจริง 250 ม.</p>
+        <p>ค่าออกแบบตอนวงโคจรสูงเฉลี่ย 407 กม. คือแนวกวาดกว้างราว 245 กม. GPM ยกวงโคจรขึ้นเป็นเฉลี่ย 442 กม. เมื่อ 7–8 พ.ย. 2566 (Kubota et al., 2024) เมื่อวัดจากพิกัดรอยเท้าในไฟล์ของโครงงานเองบริเวณไทย ได้ระยะห่างรอยเท้าที่กลางแนว 4.97 กม. และแนวกวาดกว้าง 246.6 กม. ก่อนยก (สูงราว 401 กม.) เทียบกับ 5.38 กม. และ 267.1 กม. หลังยก (สูงราว 434 กม.)</p>
+        <p>เรดาร์เห็นเฉพาะเม็ดฝนและเกล็ดน้ำแข็งขนาดใหญ่ ขีดตรวจจับของผลิตภัณฑ์ช่อง Ku คือ 15.46 dBZ (ATBD 2A-DPR รุ่น 7 หน้า 13) ส่วนหยดน้ำเมฆและผลึกน้ำแข็งเล็ก ๆ ที่ยอดเมฆ DPR มองไม่เห็น โครงงานนี้ใช้เฉพาะช่อง Ku จากผลิตภัณฑ์ 2A-DPR รุ่นที่ 7 (ตัวแปร zFactorFinal) ไม่ได้ใช้ช่อง Ka และนิยาม "ยอดเอคโค" ว่าเป็นระดับสูงสุดที่ค่าสะท้อนถึง 18 dBZ ซึ่งสูงกว่าขีดตรวจจับ</p>
+        <h3>MODIS กับยอดเมฆ</h3>
+        <p>MODIS บนดาวเทียม Terra (ผ่านไทยช่วงสาย) และ Aqua (ช่วงบ่าย) วัดรังสีอินฟราเรดที่แผ่ออกจากผิวบนของเมฆ ผลิตภัณฑ์ MOD06_L2 / MYD06_L2 รุ่น 6.1 แปลงเป็นความสูงยอดเมฆที่ความละเอียด 1 กม. ในหน้านี้ใช้ค่าเฉลี่ยของพิกเซล MODIS ภายในรอยเท้า DPR หลังแก้การเลื่อนตำแหน่งจากมุมมองเฉียง (parallax)</p>
+      </div>
+      <div>
+        <h3>ส่วนไหนวัดจริง ส่วนไหนประมาณ</h3>
+        <ul>
+          <li><b>กล่องสี</b> = ค่าสะท้อนที่ DPR วัดได้จริง 1 กล่องต่อ 1 รอยเท้า × 1 ชั้น 250 ม. ไม่มีการเติมหรือเกลี่ยค่า</li>
+          <li><b>แผ่นบางสีเทาถึงขาว</b> = ยอดเมฆจาก MODIS ยิ่งสูงยิ่งขาว</li>
+          <li><b>ชั้นขาวโปร่ง</b> = ส่วนที่ประมาณ คือช่วงจากยอดเอคโค 12 dBZ ขึ้นไปถึงยอดเมฆ MODIS ในคอลัมน์เดียวกัน รู้ขอบบนและขอบล่าง แต่ไม่รู้โครงสร้างข้างใน</li>
+          <li><b>เมฆที่ MODIS เห็นอย่างเดียว</b> = ไม่มีเอคโคเลย ความหนาเป็นค่าสมมติ (2 กม. ใต้ยอดที่สูงเกิน 8 กม. หรือ 1.5 กม. สำหรับเมฆต่ำ)</li>
+          <li><b>ระนาบเทา</b> = ฐานเมฆโดยประมาณ จากระดับควบแน่น (LCL) ที่คำนวณจากอุณหภูมิและจุดน้ำค้างที่ 2 ม. ของ ERA5 ณ เวลาและตำแหน่งของคู่นั้น ค่าเดียวทั้งฉาก ไม่ได้วัดฐานเมฆของพายุโดยตรง</li>
+          <li><b>ช่วงที่ DPR มองไม่เห็น</b> = ชั้นใกล้พื้นที่สัญญาณสะท้อนจากผิวโลกกลบฝน (clutter) จึงถูกตัดทิ้ง มัธยฐานทุกคู่ราว 0.9 กม. เหนือพื้นที่กลางแนวสแกน และราว 2.1 กม. ที่ ray ริม</li>
+        </ul>
+        <p id="ex-share" class="note">ทั้งชุดข้อมูล มีเพียง 13.2% ของรอยเท้าที่ MODIS เห็นเมฆที่มีเอคโคจาก DPR ส่วนที่ DPR วัดได้จริงคิดเป็น 25.9% ของปริมาตรเมฆเมื่อนับที่ 12 dBZ ขึ้นไป เหลือ 23.1% ถ้านับที่ขีดตรวจจับของเรดาร์ 15.46 dBZ และ 18.1% ที่ 18 dBZ แกนฝนจึงเป็นสามมิติจากการวัดจริง ส่วนเปลือกเมฆรอบนอกเป็นการผสานและประมาณ</p>
+        <h3>ข้อมูลอยู่ที่ไหน</h3>
+        <p id="ex-where" class="note">เซลล์ที่จับคู่ได้อยู่บนแผ่นดินไทย 28.0% อยู่เหนือทะเล 42.3% และบนแผ่นดินเมียนมา 17.2% ที่เหลือเป็นกัมพูชา ลาว และประเทศอื่น ห่างจุดศึกษามัธยฐาน 280 กม. ไกลสุด 541 กม. เพราะจุดศึกษาเป็นแค่ศูนย์กลางของกรอบ ±300 กม. ที่ใช้เลือกวงโคจร ผลทั้งหมดจึงเรียกว่า "บริเวณประเทศไทย" ไม่ใช่ "เหนือประเทศไทย"</p>
+        <h3>ข้อจำกัดที่ต้องรู้</h3>
+        <ul>
+          <li>ทุกคู่เป็นเวลากลางวัน (ราว 09–15 น.) เพราะใช้ MODIS ช่วงกลางวัน</li>
+          <li>ยังไม่มีเครื่องมือวัดยอดเมฆอิสระ (เช่นไลดาร์ CALIPSO ซึ่งหยุดเก็บข้อมูลเมื่อ มิ.ย. 2566) มาตรวจยอดเมฆ MODIS</li>
+          <li>กรอบของสองจุดศึกษาซ้อนกันได้ เมื่อวงโคจร GPM เดียวผ่านทั้งสองกรอบ รอยเท้าที่ซ้อนกันนับให้คู่ที่จุดศึกษาใกล้กว่าเพียงคู่เดียว ตัวเลขรายคู่และตัวเลขรวมจึงไม่นับซ้ำ ส่วนฉาก 3 มิติยังวาดทุกรอยเท้าในแนวสแกน (เซลล์ที่นับให้คู่อื่นแสดงเป็นสีเทา)</li>
+          <li>ใต้ฝนหนัก LCL จากผิวพื้นอาจต่ำกว่าฐานเมฆหลักของพายุ และสถานี METAR ที่ใช้เทียบอยู่ห่างพายุมัธยฐานราว 275 กม.</li>
+          <li>แกนตั้งในฉากขยายให้เห็นชัด (ค่าเริ่ม ×4) เพราะพายุกว้างหลายร้อยกิโลเมตรแต่สูงไม่ถึง 20 กม.</li>
+          <li>ตัวเลข +5.44 กม. เฉลี่ยรายรอยเท้า พายุใหญ่ไม่กี่ลูกจึงมีน้ำหนักมาก (5 คู่ภาพถือ 29% ของรอยเท้า) ถ้าให้ทุกคู่ภาพมีน้ำหนักเท่ากันได้ +4.34 กม. (ช่วงเชื่อมั่น +3.53 ถึง +5.14 กม.)</li>
+          <li>จุดใต้ให้ช่องว่างกว้างกว่าจุดเหนือชัดเจน แต่กับจุดกลางขึ้นกับวิธีแบ่งภาค และเซลล์ของจุดใต้ 75% อยู่เหนือทะเล จึงอ่านเป็นผลของภาคไม่ได้</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sources">
+    <h2>ที่มาของข้อมูล</h2>
+    <ul>
+      <li>เรดาร์: GPM DPR Precipitation Profile L2A 1.5 hours 5 km V07 (2A-DPR), NASA GES DISC — <a href="https://doi.org/10.5067/GPM/DPR/GPM/2A/07">doi:10.5067/GPM/DPR/GPM/2A/07</a></li>
+      <li>ยอดเมฆ: MODIS Atmosphere L2 Cloud Product (MOD06_L2 Terra, MYD06_L2 Aqua) collection 6.1 พร้อมไฟล์พิกัด MOD03/MYD03, LAADS DAAC — <a href="https://doi.org/10.5067/MODIS/MOD06_L2.061">doi:10.5067/MODIS/MOD06_L2.061</a> · <a href="https://doi.org/10.5067/MODIS/MYD06_L2.061">doi:10.5067/MODIS/MYD06_L2.061</a></li>
+      <li>ฐานเมฆ: ERA5 (Hersbach et al., 2020) อุณหภูมิและจุดน้ำค้างที่ 2 ม. ผ่าน Open-Meteo Historical Weather API เทียบอุณหภูมิและจุดน้ำค้างกับรายงาน METAR ที่สนามบิน จาก Iowa Environmental Mesonet (ยืนยันข้อมูลผิวพื้น ไม่ใช่การวัดฐานเมฆ)</li>
+      <li>สเปกของ DPR: Iguchi et al. (2021) ATBD 2A-DPR รุ่น 7 · Hou et al. (2014) · การยกวงโคจร: Kubota et al. (2024)</li>
+      <li>เส้นพรมแดน: Natural Earth 1:10m (สาธารณสมบัติ) · ฉาก 3 มิติวาดด้วย three.js r171 (MIT License) โหลดจาก jsDelivr</li>
+      <li>ขั้นตอนประมวลผลทั้งหมดเป็นสคริปต์ Python ของโครงงาน (จับคู่ ตัด clutter แก้ parallax ทำสถิติ ส่งออกหน้าเว็บ) ตัวเลขในหน้านี้สร้างจากไฟล์ผลลัพธ์ชุดเดียวกับเล่มโครงงาน</li>
+    </ul>
+    <p class="note" id="gen"></p>
+  </section>
+</main>
+
+<footer><div class="wrap">ข้อมูลดาวเทียมทั้งหมดเป็นข้อมูลเปิดของ NASA, JAXA และ ECMWF · หน้านี้แสดงผลการศึกษา ไม่ใช่ผลิตภัณฑ์พยากรณ์อากาศ</div></footer>
+<div class="err" id="err" hidden></div>
+<script>
+window.addEventListener('error',e=>{const b=document.getElementById('err');b.hidden=false;b.textContent='เกิดข้อผิดพลาด: '+(e.message||e.type)});
+window.addEventListener('unhandledrejection',e=>{const b=document.getElementById('err');b.hidden=false;b.textContent='โหลดไม่สำเร็จ: '+(e.reason&&e.reason.message||e.reason)});
+</script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7201 @@
+{
+"generated": "2026-12-12 21:58",
+"case3d": "20230612_0321_terra_central",
+"cls_colors": [
+"#3c3286",
+"#4771e9",
+"#33adf7",
+"#18dec0",
+"#4ef97d",
+"#a4fc3c",
+"#dde037",
+"#fcb136",
+"#f76f1a",
+"#d63506",
+"#9e1001",
+"#7a0403"
+],
+"frame_km": 900.0,
+"gap_edges": [
+0,
+2,
+4,
+6,
+8,
+10
+],
+"gap_colors": [
+"#f4a582",
+"#ffffcc",
+"#c7e9b4",
+"#7fcdbb",
+"#41b6c4",
+"#2c7fb8",
+"#253494"
+],
+"dbz0": 12.0,
+"dbz_step": 3.0,
+"ncls": 12,
+"boost_date": "2023-11-07",
+"summary": {
+"n_pairs_cells": 67,
+"n_ovp": 40,
+"n_cells": 32508,
+"gap_km": 5.436,
+"sd_km": 3.478,
+"r": 0.416,
+"gap_ci": [
+4.64,
+6.18
+],
+"r_ci": [
+0.36,
+0.47
+],
+"tha_pct": 28.0,
+"tha_gap": [
+4.75,
+3.89,
+5.62
+],
+"sea_pct": 42.3,
+"mmr_pct": 17.2,
+"dist_med_km": 280,
+"dist_max_km": 541,
+"echo_share_pct": 13.2,
+"measured_pct": 25.9,
+"measured_pct_15": 23.1,
+"measured_pct_18": 18.1,
+"measured_pct_thick": 19.0
+},
+"pairs": [
+{
+"pair": "20230204_0421_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-02-04 04:21:51",
+"t_modis_local": "2023-02-04 11:21",
+"t_dpr_utc": "2023-02-04 04:09:41",
+"t_dpr_local": "2023-02-04 11:09",
+"dt_min": 12.2,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230204-S030254-E043527.050769.V07A.HDF5",
+"gpm_orbit": "050769",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/035/2A.GPM.DPR.V9-20211125.20230204-S030254-E043527.050769.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023035.0420.061.2023131032658.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/035/MOD06_L2.A2023035.0420.061.2023131032658.hdf"
+],
+"ns": 151,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.6635,
+9.4142
+],
+"origin_map": [
+-198.6,
+-454.3
+],
+"bbox": [
+96.379,
+5.832,
+100.911,
+13.012
+],
+"fp_km": [
+5.1,
+4.94
+],
+"n_cells": 134,
+"n_cells_all": 134,
+"own_fp_pct": 100.0,
+"gap_km": 2.983,
+"cth_km": 6.431,
+"et_km": 3.448,
+"r": 0.13,
+"dbz_max": 44.8,
+"vza_med": 63.8,
+"vza_min": 62.3,
+"vza_max": 65.2,
+"parallax_med_km": 11.5,
+"lza_max": 18.2,
+"lcl_agl_km": 0.362,
+"lcl_loc": "cells",
+"era5_ll": [
+98.885,
+10.472
+],
+"t2m_c": 27.3,
+"td2m_c": 24.4,
+"metar": "VTSB",
+"metar_dist_km": 152.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 0.341,
+"share_pct": {
+"measured": 8.0,
+"blind": 4.4,
+"gap": 0.0,
+"inferred": 7.4,
+"modis_only": 80.2
+},
+"modis_cloud_cols": 3875,
+"modis_cloud_echo_cols": 152,
+"cells": {
+"ll": [
+98.89,
+10.47
+],
+"dist_med_km": 131.0,
+"dist_max_km": 203.0,
+"tha_pct": 45.5,
+"sea_pct": 16.4,
+"nbr_pct": 38.1
+},
+"same_gpm_granule": [],
+"data_bytes": 198970,
+"bin_bytes": 123669,
+"n_runs": 1057,
+"case3d": false
+},
+{
+"pair": "20230205_0322_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-02-05 03:22:51",
+"t_modis_local": "2023-02-05 10:22",
+"t_dpr_utc": "2023-02-05 03:16:19",
+"t_dpr_local": "2023-02-05 10:16",
+"dt_min": 6.5,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230205-S021133-E034406.050784.V07A.HDF5",
+"gpm_orbit": "050784",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/036/2A.GPM.DPR.V9-20211125.20230205-S021133-E034406.050784.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023036.0320.061.2023131052730.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/036/MOD06_L2.A2023036.0320.061.2023131052730.hdf"
+],
+"ns": 59,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+104.3002,
+16.4945
+],
+"origin_map": [
+410.9,
+333.0
+],
+"bbox": [
+102.741,
+14.804,
+105.841,
+18.2
+],
+"fp_km": [
+5.11,
+4.94
+],
+"n_cells": 114,
+"n_cells_all": 114,
+"own_fp_pct": 100.0,
+"gap_km": 1.512,
+"cth_km": 6.731,
+"et_km": 5.219,
+"r": 0.2,
+"dbz_max": 43.2,
+"vza_med": 14.8,
+"vza_min": 1.7,
+"vza_max": 17.7,
+"parallax_med_km": 1.8,
+"lza_max": 18.1,
+"lcl_agl_km": 0.358,
+"lcl_loc": "cells",
+"era5_ll": [
+103.054,
+17.103
+],
+"t2m_c": 25.1,
+"td2m_c": 22.2,
+"metar": "VTBD",
+"metar_dist_km": 441.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.497,
+"share_pct": {
+"measured": 19.9,
+"blind": 7.7,
+"gap": 0.1,
+"inferred": 6.9,
+"modis_only": 65.5
+},
+"modis_cloud_cols": 1514,
+"modis_cloud_echo_cols": 121,
+"cells": {
+"ll": [
+103.05,
+17.1
+],
+"dist_med_km": 364.0,
+"dist_max_km": 510.0,
+"tha_pct": 100.0,
+"sea_pct": 0.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [],
+"data_bytes": 90746,
+"bin_bytes": 50251,
+"n_runs": 799,
+"case3d": false
+},
+{
+"pair": "20230416_0711_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-04-16 07:11:01",
+"t_modis_local": "2023-04-16 14:11",
+"t_dpr_utc": "2023-04-16 07:15:38",
+"t_dpr_local": "2023-04-16 14:15",
+"dt_min": -4.6,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230416-S060854-E074127.051876.V07A.HDF5",
+"gpm_orbit": "051876",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/106/2A.GPM.DPR.V9-20211125.20230416-S060854-E074127.051876.V07A.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023106.0705.061.2023135001202.hdf",
+"MYD06_L2.A2023106.0710.061.2023135001024.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/106/MYD06_L2.A2023106.0705.061.2023135001202.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/106/MYD06_L2.A2023106.0710.061.2023135001024.hdf"
+],
+"ns": 153,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+99.7159,
+9.5088
+],
+"origin_map": [
+-84.8,
+-443.8
+],
+"bbox": [
+97.405,
+5.911,
+102.0,
+13.097
+],
+"fp_km": [
+5.07,
+4.94
+],
+"n_cells": 456,
+"n_cells_all": 456,
+"own_fp_pct": 100.0,
+"gap_km": 6.348,
+"cth_km": 12.196,
+"et_km": 5.848,
+"r": -0.05,
+"dbz_max": 47.0,
+"vza_med": 23.6,
+"vza_min": 11.0,
+"vza_max": 28.8,
+"parallax_med_km": 5.4,
+"lza_max": 18.1,
+"lcl_agl_km": 0.655,
+"lcl_loc": "cells",
+"era5_ll": [
+100.176,
+9.635
+],
+"t2m_c": 29.1,
+"td2m_c": 23.9,
+"metar": "VTSB",
+"metar_dist_km": 125.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.64,
+"share_pct": {
+"measured": 14.7,
+"blind": 2.8,
+"gap": 8.3,
+"inferred": 19.7,
+"modis_only": 54.5
+},
+"modis_cloud_cols": 6567,
+"modis_cloud_echo_cols": 788,
+"cells": {
+"ll": [
+100.18,
+9.64
+],
+"dist_med_km": 93.0,
+"dist_max_km": 174.0,
+"tha_pct": 13.8,
+"sea_pct": 86.2,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [],
+"data_bytes": 234375,
+"bin_bytes": 144497,
+"n_runs": 4909,
+"case3d": false
+},
+{
+"pair": "20230530_0656_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-05-30 06:56:20",
+"t_modis_local": "2023-05-30 13:56",
+"t_dpr_utc": "2023-05-30 06:55:28",
+"t_dpr_local": "2023-05-30 13:55",
+"dt_min": 0.9,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230530-S062942-E080211.052561.V07A.HDF5",
+"gpm_orbit": "052561",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/150/2A.GPM.DPR.V9-20211125.20230530-S062942-E080211.052561.V07A.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023150.0655.061.2023150193758.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/150/MYD06_L2.A2023150.0655.061.2023150193758.hdf"
+],
+"ns": 147,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.4353,
+9.3973
+],
+"origin_map": [
+-7.0,
+-456.2
+],
+"bbox": [
+98.205,
+5.924,
+102.69,
+12.86
+],
+"fp_km": [
+5.06,
+4.94
+],
+"n_cells": 1043,
+"n_cells_all": 1044,
+"own_fp_pct": 87.6,
+"gap_km": 5.411,
+"cth_km": 11.685,
+"et_km": 6.274,
+"r": 0.5,
+"dbz_max": 53.0,
+"vza_med": 23.9,
+"vza_min": 0.2,
+"vza_max": 34.9,
+"parallax_med_km": 5.0,
+"lza_max": 18.2,
+"lcl_agl_km": 0.501,
+"lcl_loc": "cells",
+"era5_ll": [
+99.528,
+7.853
+],
+"t2m_c": 29.0,
+"td2m_c": 25.0,
+"metar": "VTSB",
+"metar_dist_km": 148.0,
+"metar_lcl_km": 0.875,
+"base_msl_km": 0.479,
+"share_pct": {
+"measured": 22.4,
+"blind": 5.5,
+"gap": 6.1,
+"inferred": 24.1,
+"modis_only": 41.8
+},
+"modis_cloud_cols": 7114,
+"modis_cloud_echo_cols": 1291,
+"cells": {
+"ll": [
+99.53,
+7.85
+],
+"dist_med_km": 211.0,
+"dist_max_km": 378.0,
+"tha_pct": 45.6,
+"sea_pct": 53.3,
+"nbr_pct": 1.1
+},
+"same_gpm_granule": [
+"20230530_0657_aqua_central"
+],
+"data_bytes": 253911,
+"bin_bytes": 158498,
+"n_runs": 8650,
+"case3d": false
+},
+{
+"pair": "20230530_0657_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-05-30 06:57:31",
+"t_modis_local": "2023-05-30 13:57",
+"t_dpr_utc": "2023-05-30 06:56:51",
+"t_dpr_local": "2023-05-30 13:56",
+"dt_min": 0.7,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230530-S062942-E080211.052561.V07A.HDF5",
+"gpm_orbit": "052561",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/150/2A.GPM.DPR.V9-20211125.20230530-S062942-E080211.052561.V07A.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023150.0655.061.2023150193758.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/150/MYD06_L2.A2023150.0655.061.2023150193758.hdf"
+],
+"ns": 143,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.4722,
+14.2975
+],
+"origin_map": [
+213.2,
+88.7
+],
+"bbox": [
+100.215,
+10.912,
+104.768,
+17.675
+],
+"fp_km": [
+5.07,
+4.94
+],
+"n_cells": 509,
+"n_cells_all": 513,
+"own_fp_pct": 94.6,
+"gap_km": 1.998,
+"cth_km": 8.341,
+"et_km": 6.343,
+"r": 0.61,
+"dbz_max": 48.8,
+"vza_med": 18.0,
+"vza_min": 1.0,
+"vza_max": 33.3,
+"parallax_med_km": 2.1,
+"lza_max": 18.2,
+"lcl_agl_km": 1.179,
+"lcl_loc": "cells",
+"era5_ll": [
+102.558,
+14.456
+],
+"t2m_c": 33.4,
+"td2m_c": 24.0,
+"metar": "VTBD",
+"metar_dist_km": 219.0,
+"metar_lcl_km": 1.375,
+"base_msl_km": 1.294,
+"share_pct": {
+"measured": 29.7,
+"blind": 1.2,
+"gap": 3.8,
+"inferred": 12.4,
+"modis_only": 53.0
+},
+"modis_cloud_cols": 6772,
+"modis_cloud_echo_cols": 606,
+"cells": {
+"ll": [
+102.57,
+14.46
+],
+"dist_med_km": 203.0,
+"dist_max_km": 419.0,
+"tha_pct": 88.0,
+"sea_pct": 1.2,
+"nbr_pct": 10.8
+},
+"same_gpm_granule": [
+"20230530_0656_aqua_south"
+],
+"data_bytes": 236975,
+"bin_bytes": 134497,
+"n_runs": 4477,
+"case3d": false
+},
+{
+"pair": "20230601_0643_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-06-01 06:43:09",
+"t_modis_local": "2023-06-01 13:43",
+"t_dpr_utc": "2023-06-01 06:45:33",
+"t_dpr_local": "2023-06-01 13:45",
+"dt_min": -2.4,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230601-S061743-E075015.052592.V07A.HDF5",
+"gpm_orbit": "052592",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/152/2A.GPM.DPR.V9-20211125.20230601-S061743-E075015.052592.V07A.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023152.0640.061.2023153182017.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/152/MYD06_L2.A2023152.0640.061.2023153182017.hdf"
+],
+"ns": 57,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.6666,
+16.5329
+],
+"origin_map": [
+-306.4,
+337.2
+],
+"bbox": [
+96.114,
+14.905,
+99.224,
+18.149
+],
+"fp_km": [
+5.13,
+4.93
+],
+"n_cells": 0,
+"n_cells_all": 59,
+"own_fp_pct": 15.5,
+"gap_km": null,
+"cth_km": null,
+"et_km": null,
+"r": null,
+"dbz_max": 44.3,
+"vza_med": null,
+"vza_min": null,
+"vza_max": null,
+"parallax_med_km": null,
+"lza_max": 18.2,
+"lcl_agl_km": 0.843,
+"lcl_loc": "cells",
+"era5_ll": [
+98.135,
+16.465
+],
+"t2m_c": 31.0,
+"td2m_c": 24.2,
+"metar": "VTBD",
+"metar_dist_km": 388.0,
+"metar_lcl_km": 1.625,
+"base_msl_km": 0.832,
+"share_pct": {
+"measured": 23.4,
+"blind": 1.6,
+"gap": 1.7,
+"inferred": 6.7,
+"modis_only": 66.5
+},
+"modis_cloud_cols": 1782,
+"modis_cloud_echo_cols": 68,
+"cells": null,
+"same_gpm_granule": [
+"20230601_0644_aqua_north"
+],
+"data_bytes": 77362,
+"bin_bytes": 47383,
+"n_runs": 539,
+"case3d": false
+},
+{
+"pair": "20230601_0644_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-06-01 06:44:06",
+"t_modis_local": "2023-06-01 13:44",
+"t_dpr_utc": "2023-06-01 06:46:08",
+"t_dpr_local": "2023-06-01 13:46",
+"dt_min": -2.0,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230601-S061743-E075015.052592.V07A.HDF5",
+"gpm_orbit": "052592",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/152/2A.GPM.DPR.V9-20211125.20230601-S061743-E075015.052592.V07A.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023152.0640.061.2023153182017.hdf",
+"MYD06_L2.A2023152.0645.061.2023153180757.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/152/MYD06_L2.A2023152.0640.061.2023153182017.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/152/MYD06_L2.A2023152.0645.061.2023153180757.hdf"
+],
+"ns": 151,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.5996,
+18.6144
+],
+"origin_map": [
+-205.5,
+568.7
+],
+"bbox": [
+96.183,
+15.069,
+101.074,
+22.152
+],
+"fp_km": [
+5.14,
+4.93
+],
+"n_cells": 223,
+"n_cells_all": 223,
+"own_fp_pct": 96.8,
+"gap_km": 0.915,
+"cth_km": 7.657,
+"et_km": 6.742,
+"r": 0.54,
+"dbz_max": 45.6,
+"vza_med": 35.2,
+"vza_min": 22.9,
+"vza_max": 51.2,
+"parallax_med_km": 5.1,
+"lza_max": 18.2,
+"lcl_agl_km": 1.584,
+"lcl_loc": "cells",
+"era5_ll": [
+98.951,
+19.197
+],
+"t2m_c": 35.0,
+"td2m_c": 22.4,
+"metar": "VTCL",
+"metar_dist_km": 118.0,
+"metar_lcl_km": 1.5,
+"base_msl_km": 2.112,
+"share_pct": {
+"measured": 38.0,
+"blind": 1.4,
+"gap": 4.5,
+"inferred": 9.1,
+"modis_only": 46.9
+},
+"modis_cloud_cols": 5912,
+"modis_cloud_echo_cols": 257,
+"cells": {
+"ll": [
+98.95,
+19.2
+],
+"dist_med_km": 171.0,
+"dist_max_km": 354.0,
+"tha_pct": 50.2,
+"sea_pct": 0.0,
+"nbr_pct": 49.8
+},
+"same_gpm_granule": [
+"20230601_0643_aqua_central"
+],
+"data_bytes": 213398,
+"bin_bytes": 127624,
+"n_runs": 1848,
+"case3d": false
+},
+{
+"pair": "20230610_0337_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-06-10 03:37:58",
+"t_modis_local": "2023-06-10 10:37",
+"t_dpr_utc": "2023-06-10 03:35:14",
+"t_dpr_local": "2023-06-10 10:35",
+"dt_min": 2.7,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230610-S030834-E044105.052730.V07A.HDF5",
+"gpm_orbit": "052730",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/161/2A.GPM.DPR.V9-20211125.20230610-S030834-E044105.052730.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023161.0335.061.2023163212222.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/161/MOD06_L2.A2023161.0335.061.2023163212222.hdf"
+],
+"ns": 59,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+104.2999,
+12.4942
+],
+"origin_map": [
+410.9,
+-111.8
+],
+"bbox": [
+102.791,
+10.806,
+105.824,
+14.197
+],
+"fp_km": [
+5.12,
+4.94
+],
+"n_cells": 174,
+"n_cells_all": 174,
+"own_fp_pct": 100.0,
+"gap_km": 4.51,
+"cth_km": 9.984,
+"et_km": 5.474,
+"r": 0.06,
+"dbz_max": 41.8,
+"vza_med": 42.3,
+"vza_min": 37.6,
+"vza_max": 45.9,
+"parallax_med_km": 9.1,
+"lza_max": 18.1,
+"lcl_agl_km": 0.131,
+"lcl_loc": "cells",
+"era5_ll": [
+103.493,
+11.699
+],
+"t2m_c": 26.1,
+"td2m_c": 25.1,
+"metar": "VTBD",
+"metar_dist_km": 399.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 0.167,
+"share_pct": {
+"measured": 17.4,
+"blind": 7.3,
+"gap": 1.7,
+"inferred": 17.5,
+"modis_only": 56.1
+},
+"modis_cloud_cols": 1525,
+"modis_cloud_echo_cols": 204,
+"cells": {
+"ll": [
+103.49,
+11.7
+],
+"dist_med_km": 415.0,
+"dist_max_km": 496.0,
+"tha_pct": 0.6,
+"sea_pct": 1.7,
+"nbr_pct": 97.7
+},
+"same_gpm_granule": [
+"20230610_0339_terra_south"
+],
+"data_bytes": 80916,
+"bin_bytes": 53161,
+"n_runs": 1381,
+"case3d": false
+},
+{
+"pair": "20230610_0339_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-06-10 03:39:09",
+"t_modis_local": "2023-06-10 10:39",
+"t_dpr_utc": "2023-06-10 03:34:00",
+"t_dpr_local": "2023-06-10 10:34",
+"dt_min": 5.2,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230610-S030834-E044105.052730.V07A.HDF5",
+"gpm_orbit": "052730",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/161/2A.GPM.DPR.V9-20211125.20230610-S030834-E044105.052730.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023161.0335.061.2023163212222.hdf",
+"MOD06_L2.A2023161.0340.061.2023163213306.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/161/MOD06_L2.A2023161.0335.061.2023163212222.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/161/MOD06_L2.A2023161.0340.061.2023163213306.hdf"
+],
+"ns": 89,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.5119,
+8.1268
+],
+"origin_map": [
+217.5,
+-597.5
+],
+"bbox": [
+100.782,
+5.822,
+104.259,
+10.446
+],
+"fp_km": [
+5.11,
+4.94
+],
+"n_cells": 545,
+"n_cells_all": 545,
+"own_fp_pct": 100.0,
+"gap_km": 5.619,
+"cth_km": 13.439,
+"et_km": 7.82,
+"r": 0.4,
+"dbz_max": 57.5,
+"vza_med": 41.0,
+"vza_min": 32.4,
+"vza_max": 44.0,
+"parallax_med_km": 11.9,
+"lza_max": 18.1,
+"lcl_agl_km": 0.343,
+"lcl_loc": "cells",
+"era5_ll": [
+102.624,
+8.542
+],
+"t2m_c": 28.3,
+"td2m_c": 25.6,
+"metar": "VTSB",
+"metar_dist_km": 387.0,
+"metar_lcl_km": 0.875,
+"base_msl_km": 0.33,
+"share_pct": {
+"measured": 41.8,
+"blind": 6.9,
+"gap": 15.3,
+"inferred": 19.7,
+"modis_only": 16.4
+},
+"modis_cloud_cols": 2188,
+"modis_cloud_echo_cols": 739,
+"cells": {
+"ll": [
+102.62,
+8.54
+],
+"dist_med_km": 359.0,
+"dist_max_km": 424.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20230610_0337_terra_central"
+],
+"data_bytes": 163458,
+"bin_bytes": 117521,
+"n_runs": 9549,
+"case3d": false
+},
+{
+"pair": "20230612_0320_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-06-12 03:20:41",
+"t_modis_local": "2023-06-12 10:20",
+"t_dpr_utc": "2023-06-12 03:25:12",
+"t_dpr_local": "2023-06-12 10:25",
+"dt_min": -4.5,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230612-S025654-E042924.052761.V07A.HDF5",
+"gpm_orbit": "052761",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/163/2A.GPM.DPR.V9-20211125.20230612-S025654-E042924.052761.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023163.0315.061.2023163205107.hdf",
+"MOD06_L2.A2023163.0320.061.2023163205035.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/163/MOD06_L2.A2023163.0315.061.2023163205107.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/163/MOD06_L2.A2023163.0320.061.2023163205035.hdf"
+],
+"ns": 145,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.9648,
+18.2545
+],
+"origin_map": [
+50.3,
+528.7
+],
+"bbox": [
+98.636,
+14.807,
+103.359,
+21.72
+],
+"fp_km": [
+5.12,
+4.93
+],
+"n_cells": 106,
+"n_cells_all": 117,
+"own_fp_pct": 80.1,
+"gap_km": 1.537,
+"cth_km": 4.726,
+"et_km": 3.189,
+"r": 0.16,
+"dbz_max": 43.6,
+"vza_med": 26.5,
+"vza_min": 12.3,
+"vza_max": 39.6,
+"parallax_med_km": 2.0,
+"lza_max": 18.2,
+"lcl_agl_km": 0.512,
+"lcl_loc": "cells",
+"era5_ll": [
+101.115,
+18.703
+],
+"t2m_c": 28.2,
+"td2m_c": 24.1,
+"metar": "VTCL",
+"metar_dist_km": 176.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 0.962,
+"share_pct": {
+"measured": 5.4,
+"blind": 5.1,
+"gap": 0.1,
+"inferred": 3.8,
+"modis_only": 85.7
+},
+"modis_cloud_cols": 5748,
+"modis_cloud_echo_cols": 155,
+"cells": {
+"ll": [
+101.16,
+18.78
+],
+"dist_med_km": 195.0,
+"dist_max_km": 425.0,
+"tha_pct": 36.8,
+"sea_pct": 0.0,
+"nbr_pct": 63.2
+},
+"same_gpm_granule": [
+"20230612_0321_terra_central",
+"20230612_0322_terra_south"
+],
+"data_bytes": 214639,
+"bin_bytes": 117945,
+"n_runs": 853,
+"case3d": false
+},
+{
+"pair": "20230612_0321_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-06-12 03:21:38",
+"t_modis_local": "2023-06-12 10:21",
+"t_dpr_utc": "2023-06-12 03:24:12",
+"t_dpr_local": "2023-06-12 10:24",
+"dt_min": -2.6,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230612-S025654-E042924.052761.V07A.HDF5",
+"gpm_orbit": "052761",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/163/2A.GPM.DPR.V9-20211125.20230612-S025654-E042924.052761.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023163.0320.061.2023163205035.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/163/MOD06_L2.A2023163.0320.061.2023163205035.hdf"
+],
+"ns": 143,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+99.4403,
+14.7757
+],
+"origin_map": [
+-114.6,
+141.9
+],
+"bbox": [
+97.192,
+11.364,
+101.741,
+18.204
+],
+"fp_km": [
+5.12,
+4.94
+],
+"n_cells": 1169,
+"n_cells_all": 1533,
+"own_fp_pct": 67.6,
+"gap_km": 3.563,
+"cth_km": 9.295,
+"et_km": 5.732,
+"r": 0.69,
+"dbz_max": 54.4,
+"vza_med": 38.1,
+"vza_min": 27.1,
+"vza_max": 43.6,
+"parallax_med_km": 7.5,
+"lza_max": 18.2,
+"lcl_agl_km": 0.194,
+"lcl_loc": "cells",
+"era5_ll": [
+98.622,
+13.487
+],
+"t2m_c": 25.3,
+"td2m_c": 23.7,
+"metar": "VTBD",
+"metar_dist_km": 220.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 0.264,
+"share_pct": {
+"measured": 37.0,
+"blind": 10.2,
+"gap": 2.5,
+"inferred": 21.8,
+"modis_only": 28.5
+},
+"modis_cloud_cols": 6499,
+"modis_cloud_echo_cols": 1725,
+"cells": {
+"ll": [
+98.59,
+13.79
+],
+"dist_med_km": 288.0,
+"dist_max_km": 379.0,
+"tha_pct": 27.8,
+"sea_pct": 23.3,
+"nbr_pct": 48.9
+},
+"same_gpm_granule": [
+"20230612_0320_terra_north",
+"20230612_0322_terra_south"
+],
+"data_bytes": 286997,
+"bin_bytes": 174747,
+"n_runs": 12527,
+"case3d": true
+},
+{
+"pair": "20230612_0322_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-06-12 03:22:50",
+"t_modis_local": "2023-06-12 10:22",
+"t_dpr_utc": "2023-06-12 03:22:49",
+"t_dpr_local": "2023-06-12 10:22",
+"dt_min": 0.0,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230612-S025654-E042924.052761.V07A.HDF5",
+"gpm_orbit": "052761",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/163/2A.GPM.DPR.V9-20211125.20230612-S025654-E042924.052761.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023163.0320.061.2023163205035.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/163/MOD06_L2.A2023163.0320.061.2023163205035.hdf"
+],
+"ns": 137,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.3962,
+9.8819
+],
+"origin_map": [
+-335.6,
+-402.3
+],
+"bbox": [
+95.258,
+6.589,
+99.568,
+13.191
+],
+"fp_km": [
+5.11,
+4.94
+],
+"n_cells": 1658,
+"n_cells_all": 1703,
+"own_fp_pct": 96.4,
+"gap_km": 3.414,
+"cth_km": 9.508,
+"et_km": 6.094,
+"r": 0.56,
+"dbz_max": 53.2,
+"vza_med": 38.1,
+"vza_min": 28.1,
+"vza_max": 48.9,
+"parallax_med_km": 7.6,
+"lza_max": 18.2,
+"lcl_agl_km": 0.314,
+"lcl_loc": "cells",
+"era5_ll": [
+97.897,
+10.912
+],
+"t2m_c": 27.8,
+"td2m_c": 25.3,
+"metar": "VTSB",
+"metar_dist_km": 241.0,
+"metar_lcl_km": null,
+"base_msl_km": 0.28,
+"share_pct": {
+"measured": 37.5,
+"blind": 8.2,
+"gap": 7.4,
+"inferred": 23.1,
+"modis_only": 23.8
+},
+"modis_cloud_cols": 6222,
+"modis_cloud_echo_cols": 2025,
+"cells": {
+"ll": [
+97.87,
+10.81
+],
+"dist_med_km": 279.0,
+"dist_max_km": 479.0,
+"tha_pct": 2.1,
+"sea_pct": 79.3,
+"nbr_pct": 18.7
+},
+"same_gpm_granule": [
+"20230612_0320_terra_north",
+"20230612_0321_terra_central"
+],
+"data_bytes": 267036,
+"bin_bytes": 180248,
+"n_runs": 14568,
+"case3d": false
+},
+{
+"pair": "20230614_0303_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-06-14 03:03:37",
+"t_modis_local": "2023-06-14 10:03",
+"t_dpr_utc": "2023-06-14 03:13:58",
+"t_dpr_local": "2023-06-14 10:13",
+"dt_min": -10.3,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230614-S024502-E041732.052792.V07A.HDF5",
+"gpm_orbit": "052792",
+"gpm_version": "V07A",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/165/2A.GPM.DPR.V9-20211125.20230614-S024502-E041732.052792.V07A.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023165.0300.061.2023165133901.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/165/MOD06_L2.A2023165.0300.061.2023165133901.hdf"
+],
+"ns": 61,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.1841,
+20.472
+],
+"origin_map": [
+-466.6,
+775.2
+],
+"bbox": [
+94.577,
+18.736,
+97.814,
+22.224
+],
+"fp_km": [
+5.13,
+4.93
+],
+"n_cells": 0,
+"n_cells_all": 0,
+"own_fp_pct": 100.0,
+"gap_km": null,
+"cth_km": null,
+"et_km": null,
+"r": null,
+"dbz_max": 39.4,
+"vza_med": null,
+"vza_min": null,
+"vza_max": null,
+"parallax_med_km": null,
+"lza_max": 18.2,
+"lcl_agl_km": 0.186,
+"lcl_loc": "bbox",
+"era5_ll": [
+96.195,
+20.48
+],
+"t2m_c": 24.8,
+"td2m_c": 23.3,
+"metar": "VTCL",
+"metar_dist_km": 425.0,
+"metar_lcl_km": 0.375,
+"base_msl_km": 0.445,
+"share_pct": {
+"measured": 68.1,
+"blind": 28.3,
+"gap": 2.2,
+"inferred": 0.0,
+"modis_only": 1.4
+},
+"modis_cloud_cols": 32,
+"modis_cloud_echo_cols": 0,
+"cells": null,
+"same_gpm_granule": [],
+"data_bytes": 91326,
+"bin_bytes": 66604,
+"n_runs": 3756,
+"case3d": false
+},
+{
+"pair": "20230707_0720_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-07-07 07:20:45",
+"t_modis_local": "2023-07-07 14:20",
+"t_dpr_utc": "2023-07-07 07:08:32",
+"t_dpr_local": "2023-07-07 14:08",
+"dt_min": 12.2,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230707-S060153-E073424.053152.V07B.HDF5",
+"gpm_orbit": "053152",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/188/2A.GPM.DPR.V9-20211125.20230707-S060153-E073424.053152.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023188.0715.061.2023190171350.hdf",
+"MYD06_L2.A2023188.0720.061.2023190171115.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/188/MYD06_L2.A2023188.0715.061.2023190171350.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/188/MYD06_L2.A2023188.0720.061.2023190171115.hdf"
+],
+"ns": 140,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.2765,
+9.781
+],
+"origin_map": [
+84.0,
+-413.5
+],
+"bbox": [
+99.077,
+6.452,
+103.453,
+13.1
+],
+"fp_km": [
+5.06,
+4.94
+],
+"n_cells": 1066,
+"n_cells_all": 1120,
+"own_fp_pct": 87.9,
+"gap_km": 6.351,
+"cth_km": 13.789,
+"et_km": 7.438,
+"r": 0.37,
+"dbz_max": 59.3,
+"vza_med": 47.0,
+"vza_min": 33.1,
+"vza_max": 50.9,
+"parallax_med_km": 15.4,
+"lza_max": 18.2,
+"lcl_agl_km": 0.55,
+"lcl_loc": "cells",
+"era5_ll": [
+102.012,
+9.031
+],
+"t2m_c": 28.3,
+"td2m_c": 23.9,
+"metar": "VTSB",
+"metar_dist_km": 314.0,
+"metar_lcl_km": 1.375,
+"base_msl_km": 0.53,
+"share_pct": {
+"measured": 26.5,
+"blind": 3.5,
+"gap": 9.1,
+"inferred": 26.1,
+"modis_only": 34.9
+},
+"modis_cloud_cols": 6737,
+"modis_cloud_echo_cols": 1433,
+"cells": {
+"ll": [
+102.04,
+8.99
+],
+"dist_med_km": 297.0,
+"dist_max_km": 447.0,
+"tha_pct": 1.1,
+"sea_pct": 98.7,
+"nbr_pct": 0.2
+},
+"same_gpm_granule": [
+"20230707_0721_aqua_central"
+],
+"data_bytes": 253004,
+"bin_bytes": 164945,
+"n_runs": 11037,
+"case3d": false
+},
+{
+"pair": "20230707_0721_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-07-07 07:21:56",
+"t_modis_local": "2023-07-07 14:21",
+"t_dpr_utc": "2023-07-07 07:07:16",
+"t_dpr_local": "2023-07-07 14:07",
+"dt_min": 14.7,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230707-S060153-E073424.053152.V07B.HDF5",
+"gpm_orbit": "053152",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/188/2A.GPM.DPR.V9-20211125.20230707-S060153-E073424.053152.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023188.0720.061.2023190171115.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/188/MYD06_L2.A2023188.0720.061.2023190171115.hdf"
+],
+"ns": 141,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+99.4161,
+14.2489
+],
+"origin_map": [
+-117.2,
+83.3
+],
+"bbox": [
+97.14,
+10.904,
+101.655,
+17.585
+],
+"fp_km": [
+5.06,
+4.94
+],
+"n_cells": 172,
+"n_cells_all": 186,
+"own_fp_pct": 89.3,
+"gap_km": 2.919,
+"cth_km": 8.721,
+"et_km": 5.802,
+"r": 0.73,
+"dbz_max": 42.8,
+"vza_med": 35.9,
+"vza_min": 26.3,
+"vza_max": 46.9,
+"parallax_med_km": 4.8,
+"lza_max": 18.2,
+"lcl_agl_km": 0.67,
+"lcl_loc": "cells",
+"era5_ll": [
+99.373,
+13.151
+],
+"t2m_c": 30.0,
+"td2m_c": 24.6,
+"metar": "VTBD",
+"metar_dist_km": 158.0,
+"metar_lcl_km": 1.75,
+"base_msl_km": 0.716,
+"share_pct": {
+"measured": 10.4,
+"blind": 2.9,
+"gap": 1.4,
+"inferred": 8.3,
+"modis_only": 77.0
+},
+"modis_cloud_cols": 5749,
+"modis_cloud_echo_cols": 209,
+"cells": {
+"ll": [
+99.35,
+13.27
+],
+"dist_med_km": 232.0,
+"dist_max_km": 428.0,
+"tha_pct": 89.5,
+"sea_pct": 3.5,
+"nbr_pct": 7.0
+},
+"same_gpm_granule": [
+"20230707_0720_aqua_south"
+],
+"data_bytes": 206216,
+"bin_bytes": 117124,
+"n_runs": 1316,
+"case3d": false
+},
+{
+"pair": "20230709_0706_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-07-09 07:06:14",
+"t_modis_local": "2023-07-09 14:06",
+"t_dpr_utc": "2023-07-09 06:57:55",
+"t_dpr_local": "2023-07-09 13:57",
+"dt_min": 8.3,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230709-S055039-E072310.053183.V07B.HDF5",
+"gpm_orbit": "053183",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/190/2A.GPM.DPR.V9-20211125.20230709-S055039-E072310.053183.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023190.0705.061.2023192020815.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/190/MYD06_L2.A2023190.0705.061.2023192020815.hdf"
+],
+"ns": 59,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.2392,
+7.5636
+],
+"origin_map": [
+-460.7,
+-660.1
+],
+"bbox": [
+94.747,
+5.906,
+97.732,
+9.209
+],
+"fp_km": [
+5.05,
+4.95
+],
+"n_cells": 1013,
+"n_cells_all": 1013,
+"own_fp_pct": 100.0,
+"gap_km": 6.516,
+"cth_km": 12.662,
+"et_km": 6.146,
+"r": 0.15,
+"dbz_max": 51.2,
+"vza_med": 31.5,
+"vza_min": 26.3,
+"vza_max": 35.4,
+"parallax_med_km": 7.8,
+"lza_max": 18.1,
+"lcl_agl_km": 0.439,
+"lcl_loc": "cells",
+"era5_ll": [
+96.692,
+7.811
+],
+"t2m_c": 27.8,
+"td2m_c": 24.3,
+"metar": "VTSB",
+"metar_dist_km": 308.0,
+"metar_lcl_km": 0.5,
+"base_msl_km": 0.404,
+"share_pct": {
+"measured": 44.3,
+"blind": 7.8,
+"gap": 6.0,
+"inferred": 38.1,
+"modis_only": 3.8
+},
+"modis_cloud_cols": 1510,
+"modis_cloud_echo_cols": 1179,
+"cells": {
+"ll": [
+96.69,
+7.81
+],
+"dist_med_km": 369.0,
+"dist_max_km": 486.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [],
+"data_bytes": 143404,
+"bin_bytes": 106426,
+"n_runs": 12034,
+"case3d": false
+},
+{
+"pair": "20230710_0611_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-07-10 06:11:04",
+"t_modis_local": "2023-07-10 13:11",
+"t_dpr_utc": "2023-07-10 06:03:58",
+"t_dpr_local": "2023-07-10 13:03",
+"dt_min": 7.1,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230710-S045842-E063113.053198.V07B.HDF5",
+"gpm_orbit": "053198",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/191/2A.GPM.DPR.V9-20211125.20230710-S045842-E063113.053198.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023191.0610.061.2023192192333.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/191/MYD06_L2.A2023191.0610.061.2023192192333.hdf"
+],
+"ns": 148,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.0572,
+14.6604
+],
+"origin_map": [
+168.4,
+129.0
+],
+"bbox": [
+99.71,
+11.172,
+104.362,
+18.14
+],
+"fp_km": [
+5.06,
+4.94
+],
+"n_cells": 157,
+"n_cells_all": 193,
+"own_fp_pct": 85.2,
+"gap_km": 0.08,
+"cth_km": 4.574,
+"et_km": 4.494,
+"r": 0.48,
+"dbz_max": 47.8,
+"vza_med": 64.6,
+"vza_min": 60.0,
+"vza_max": 65.3,
+"parallax_med_km": 8.3,
+"lza_max": 18.1,
+"lcl_agl_km": 0.762,
+"lcl_loc": "cells",
+"era5_ll": [
+102.296,
+13.614
+],
+"t2m_c": 31.2,
+"td2m_c": 25.1,
+"metar": "VTBD",
+"metar_dist_km": 186.0,
+"metar_lcl_km": 0.875,
+"base_msl_km": 0.902,
+"share_pct": {
+"measured": 45.5,
+"blind": 8.4,
+"gap": 4.2,
+"inferred": 2.0,
+"modis_only": 39.9
+},
+"modis_cloud_cols": 4030,
+"modis_cloud_echo_cols": 219,
+"cells": {
+"ll": [
+102.39,
+13.24
+],
+"dist_med_km": 268.0,
+"dist_max_km": 422.0,
+"tha_pct": 53.5,
+"sea_pct": 0.0,
+"nbr_pct": 46.5
+},
+"same_gpm_granule": [
+"20230710_0612_aqua_north"
+],
+"data_bytes": 250642,
+"bin_bytes": 138902,
+"n_runs": 4574,
+"case3d": false
+},
+{
+"pair": "20230710_0612_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-07-10 06:12:01",
+"t_modis_local": "2023-07-10 13:12",
+"t_dpr_utc": "2023-07-10 06:02:50",
+"t_dpr_local": "2023-07-10 13:02",
+"dt_min": 9.2,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230710-S045842-E063113.053198.V07B.HDF5",
+"gpm_orbit": "053198",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/191/2A.GPM.DPR.V9-20211125.20230710-S045842-E063113.053198.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023191.0610.061.2023192192333.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/191/MYD06_L2.A2023191.0610.061.2023192192333.hdf"
+],
+"ns": 151,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.3213,
+18.6129
+],
+"origin_map": [
+-19.3,
+568.5
+],
+"bbox": [
+97.857,
+15.069,
+102.726,
+22.149
+],
+"fp_km": [
+5.07,
+4.94
+],
+"n_cells": 236,
+"n_cells_all": 270,
+"own_fp_pct": 79.4,
+"gap_km": 2.089,
+"cth_km": 8.501,
+"et_km": 6.412,
+"r": 0.54,
+"dbz_max": 50.2,
+"vza_med": 64.8,
+"vza_min": 62.9,
+"vza_max": 65.3,
+"parallax_med_km": 18.0,
+"lza_max": 18.1,
+"lcl_agl_km": 0.82,
+"lcl_loc": "cells",
+"era5_ll": [
+100.954,
+19.396
+],
+"t2m_c": 29.1,
+"td2m_c": 22.5,
+"metar": "VTCL",
+"metar_dist_km": 196.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 1.287,
+"share_pct": {
+"measured": 52.2,
+"blind": 8.5,
+"gap": 12.0,
+"inferred": 5.5,
+"modis_only": 21.7
+},
+"modis_cloud_cols": 2326,
+"modis_cloud_echo_cols": 293,
+"cells": {
+"ll": [
+100.79,
+19.56
+],
+"dist_med_km": 203.0,
+"dist_max_km": 399.0,
+"tha_pct": 39.4,
+"sea_pct": 0.0,
+"nbr_pct": 60.6
+},
+"same_gpm_granule": [
+"20230710_0611_aqua_central"
+],
+"data_bytes": 268508,
+"bin_bytes": 159879,
+"n_runs": 8299,
+"case3d": false
+},
+{
+"pair": "20230822_0643_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-08-22 06:43:09",
+"t_modis_local": "2023-08-22 13:43",
+"t_dpr_utc": "2023-08-22 06:29:03",
+"t_dpr_local": "2023-08-22 13:29",
+"dt_min": 14.1,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230822-S060310-E073542.053868.V07B.HDF5",
+"gpm_orbit": "053868",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/234/2A.GPM.DPR.V9-20211125.20230822-S060310-E073542.053868.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023234.0640.061.2023235011642.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/234/MYD06_L2.A2023234.0640.061.2023235011642.hdf"
+],
+"ns": 146,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.2986,
+9.6576
+],
+"origin_map": [
+-238.0,
+-427.3
+],
+"bbox": [
+96.068,
+6.204,
+100.554,
+13.101
+],
+"fp_km": [
+5.09,
+4.94
+],
+"n_cells": 227,
+"n_cells_all": 296,
+"own_fp_pct": 93.1,
+"gap_km": 3.398,
+"cth_km": 6.76,
+"et_km": 3.361,
+"r": 0.14,
+"dbz_max": 43.7,
+"vza_med": 53.2,
+"vza_min": 46.7,
+"vza_max": 64.0,
+"parallax_med_km": 8.1,
+"lza_max": 18.2,
+"lcl_agl_km": 0.434,
+"lcl_loc": "cells",
+"era5_ll": [
+98.677,
+11.354
+],
+"t2m_c": 29.3,
+"td2m_c": 25.8,
+"metar": "VTSB",
+"metar_dist_km": 252.0,
+"metar_lcl_km": 1.5,
+"base_msl_km": 0.406,
+"share_pct": {
+"measured": 7.4,
+"blind": 2.8,
+"gap": 0.3,
+"inferred": 9.9,
+"modis_only": 79.6
+},
+"modis_cloud_cols": 6566,
+"modis_cloud_echo_cols": 329,
+"cells": {
+"ll": [
+98.42,
+11.11
+],
+"dist_med_km": 245.0,
+"dist_max_km": 434.0,
+"tha_pct": 4.8,
+"sea_pct": 60.8,
+"nbr_pct": 34.4
+},
+"same_gpm_granule": [
+"20230822_0644_aqua_central",
+"20230822_0646_aqua_north"
+],
+"data_bytes": 195208,
+"bin_bytes": 122484,
+"n_runs": 1604,
+"case3d": false
+},
+{
+"pair": "20230822_0644_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-08-22 06:44:20",
+"t_modis_local": "2023-08-22 13:44",
+"t_dpr_utc": "2023-08-22 06:30:26",
+"t_dpr_local": "2023-08-22 13:30",
+"dt_min": 13.9,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230822-S060310-E073542.053868.V07B.HDF5",
+"gpm_orbit": "053868",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/234/2A.GPM.DPR.V9-20211125.20230822-S060310-E073542.053868.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023234.0640.061.2023235011642.hdf",
+"MYD06_L2.A2023234.0645.061.2023235012122.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/234/MYD06_L2.A2023234.0640.061.2023235011642.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/234/MYD06_L2.A2023234.0645.061.2023235012122.hdf"
+],
+"ns": 152,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.3398,
+14.5535
+],
+"origin_map": [
+-17.3,
+117.1
+],
+"bbox": [
+97.997,
+10.982,
+102.727,
+18.116
+],
+"fp_km": [
+5.1,
+4.94
+],
+"n_cells": 282,
+"n_cells_all": 374,
+"own_fp_pct": 73.9,
+"gap_km": 4.404,
+"cth_km": 9.176,
+"et_km": 4.772,
+"r": 0.47,
+"dbz_max": 46.2,
+"vza_med": 44.0,
+"vza_min": 21.2,
+"vza_max": 50.8,
+"parallax_med_km": 8.4,
+"lza_max": 18.2,
+"lcl_agl_km": 0.913,
+"lcl_loc": "cells",
+"era5_ll": [
+99.46,
+13.095
+],
+"t2m_c": 30.0,
+"td2m_c": 22.7,
+"metar": "VTBD",
+"metar_dist_km": 154.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.973,
+"share_pct": {
+"measured": 8.5,
+"blind": 1.7,
+"gap": 1.1,
+"inferred": 11.5,
+"modis_only": 77.2
+},
+"modis_cloud_cols": 7345,
+"modis_cloud_echo_cols": 436,
+"cells": {
+"ll": [
+99.6,
+13.74
+],
+"dist_med_km": 223.0,
+"dist_max_km": 348.0,
+"tha_pct": 69.5,
+"sea_pct": 2.5,
+"nbr_pct": 28.0
+},
+"same_gpm_granule": [
+"20230822_0643_aqua_south",
+"20230822_0646_aqua_north"
+],
+"data_bytes": 242256,
+"bin_bytes": 130403,
+"n_runs": 2247,
+"case3d": false
+},
+{
+"pair": "20230822_0646_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-08-22 06:46:03",
+"t_modis_local": "2023-08-22 13:46",
+"t_dpr_utc": "2023-08-22 06:31:27",
+"t_dpr_local": "2023-08-22 13:31",
+"dt_min": 14.6,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230822-S060310-E073542.053868.V07B.HDF5",
+"gpm_orbit": "053868",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/234/2A.GPM.DPR.V9-20211125.20230822-S060310-E073542.053868.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023234.0645.061.2023235012122.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/234/MYD06_L2.A2023234.0645.061.2023235012122.hdf"
+],
+"ns": 135,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.8862,
+18.096
+],
+"origin_map": [
+149.9,
+511.0
+],
+"bbox": [
+99.628,
+14.877,
+104.191,
+21.307
+],
+"fp_km": [
+5.1,
+4.94
+],
+"n_cells": 201,
+"n_cells_all": 235,
+"own_fp_pct": 72.4,
+"gap_km": 5.281,
+"cth_km": 10.608,
+"et_km": 5.327,
+"r": 0.45,
+"dbz_max": 42.4,
+"vza_med": 13.9,
+"vza_min": 4.8,
+"vza_max": 32.3,
+"parallax_med_km": 2.4,
+"lza_max": 18.2,
+"lcl_agl_km": 0.906,
+"lcl_loc": "cells",
+"era5_ll": [
+101.869,
+18.596
+],
+"t2m_c": 31.3,
+"td2m_c": 24.0,
+"metar": "VTCL",
+"metar_dist_km": 252.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 1.331,
+"share_pct": {
+"measured": 7.5,
+"blind": 2.4,
+"gap": 1.1,
+"inferred": 11.7,
+"modis_only": 77.4
+},
+"modis_cloud_cols": 5806,
+"modis_cloud_echo_cols": 280,
+"cells": {
+"ll": [
+102.14,
+18.66
+],
+"dist_med_km": 334.0,
+"dist_max_km": 426.0,
+"tha_pct": 13.4,
+"sea_pct": 0.0,
+"nbr_pct": 86.6
+},
+"same_gpm_granule": [
+"20230822_0643_aqua_south",
+"20230822_0644_aqua_central"
+],
+"data_bytes": 206361,
+"bin_bytes": 113740,
+"n_runs": 1580,
+"case3d": false
+},
+{
+"pair": "20230824_0631_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-08-24 06:31:21",
+"t_modis_local": "2023-08-24 13:31",
+"t_dpr_utc": "2023-08-24 06:20:39",
+"t_dpr_local": "2023-08-24 13:20",
+"dt_min": 10.7,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20230824-S055158-E072430.053899.V07B.HDF5",
+"gpm_orbit": "053899",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/236/2A.GPM.DPR.V9-20211125.20230824-S055158-E072430.053899.V07B.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023236.0630.061.2023236193031.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/236/MYD06_L2.A2023236.0630.061.2023236193031.hdf"
+],
+"ns": 107,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.5894,
+19.5371
+],
+"origin_map": [
+-422.8,
+671.3
+],
+"bbox": [
+94.555,
+16.891,
+98.656,
+22.175
+],
+"fp_km": [
+5.1,
+4.93
+],
+"n_cells": 135,
+"n_cells_all": 135,
+"own_fp_pct": 100.0,
+"gap_km": 1.444,
+"cth_km": 4.953,
+"et_km": 3.509,
+"r": 0.35,
+"dbz_max": 52.7,
+"vza_med": 61.0,
+"vza_min": 56.1,
+"vza_max": 65.3,
+"parallax_med_km": 8.7,
+"lza_max": 18.1,
+"lcl_agl_km": 0.672,
+"lcl_loc": "cells",
+"era5_ll": [
+97.225,
+20.89
+],
+"t2m_c": 25.8,
+"td2m_c": 20.4,
+"metar": "VTCL",
+"metar_dist_km": 376.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 1.049,
+"share_pct": {
+"measured": 37.3,
+"blind": 3.9,
+"gap": 1.1,
+"inferred": 3.1,
+"modis_only": 54.6
+},
+"modis_cloud_cols": 3210,
+"modis_cloud_echo_cols": 173,
+"cells": {
+"ll": [
+97.23,
+20.89
+],
+"dist_med_km": 323.0,
+"dist_max_km": 448.0,
+"tha_pct": 0.0,
+"sea_pct": 0.0,
+"nbr_pct": 100.0
+},
+"same_gpm_granule": [],
+"data_bytes": 155963,
+"bin_bytes": 108988,
+"n_runs": 5020,
+"case3d": false
+},
+{
+"pair": "20231009_0409_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-10-09 04:09:40",
+"t_modis_local": "2023-10-09 11:09",
+"t_dpr_utc": "2023-10-09 03:54:59",
+"t_dpr_local": "2023-10-09 10:54",
+"dt_min": 14.7,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20231009-S024811-E042040.054613.V07B.HDF5",
+"gpm_orbit": "054613",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/282/2A.GPM.DPR.V9-20211125.20231009-S024811-E042040.054613.V07B.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023282.0405.061.2023282133523.hdf",
+"MOD06_L2.A2023282.0410.061.2023282133507.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/282/MOD06_L2.A2023282.0405.061.2023282133523.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/282/MOD06_L2.A2023282.0410.061.2023282133507.hdf"
+],
+"ns": 138,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.5823,
+9.1672
+],
+"origin_map": [
+-315.5,
+-481.8
+],
+"bbox": [
+95.42,
+5.855,
+99.713,
+12.495
+],
+"fp_km": [
+5.05,
+4.95
+],
+"n_cells": 21,
+"n_cells_all": 21,
+"own_fp_pct": 100.0,
+"gap_km": 0.423,
+"cth_km": 4.482,
+"et_km": 4.06,
+"r": 0.13,
+"dbz_max": 35.2,
+"vza_med": 52.0,
+"vza_min": 50.8,
+"vza_max": 61.0,
+"parallax_med_km": 5.7,
+"lza_max": 18.0,
+"lcl_agl_km": 0.271,
+"lcl_loc": "cells",
+"era5_ll": [
+96.306,
+10.682
+],
+"t2m_c": 26.8,
+"td2m_c": 24.6,
+"metar": "VTSB",
+"metar_dist_km": 356.0,
+"metar_lcl_km": 0.75,
+"base_msl_km": 0.24,
+"share_pct": {
+"measured": 3.9,
+"blind": 1.7,
+"gap": 1.5,
+"inferred": 1.1,
+"modis_only": 91.9
+},
+"modis_cloud_cols": 3977,
+"modis_cloud_echo_cols": 37,
+"cells": {
+"ll": [
+96.31,
+10.68
+],
+"dist_med_km": 395.0,
+"dist_max_km": 441.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [],
+"data_bytes": 172990,
+"bin_bytes": 109462,
+"n_runs": 254,
+"case3d": false
+},
+{
+"pair": "20231010_0311_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-10-10 03:11:08",
+"t_modis_local": "2023-10-10 10:11",
+"t_dpr_utc": "2023-10-10 03:00:40",
+"t_dpr_local": "2023-10-10 10:00",
+"dt_min": 10.5,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20231010-S015540-E032809.054628.V07B.HDF5",
+"gpm_orbit": "054628",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/283/2A.GPM.DPR.V9-20211125.20231010-S015540-E032809.054628.V07B.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023283.0310.061.2023283133256.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/283/MOD06_L2.A2023283.0310.061.2023283133256.hdf"
+],
+"ns": 109,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+103.8421,
+15.4821
+],
+"origin_map": [
+361.4,
+220.4
+],
+"bbox": [
+101.85,
+12.771,
+105.798,
+18.21
+],
+"fp_km": [
+5.06,
+4.94
+],
+"n_cells": 126,
+"n_cells_all": 126,
+"own_fp_pct": 100.0,
+"gap_km": 2.206,
+"cth_km": 7.791,
+"et_km": 5.585,
+"r": 0.8,
+"dbz_max": 41.9,
+"vza_med": 12.8,
+"vza_min": 0.8,
+"vza_max": 19.4,
+"parallax_med_km": 2.0,
+"lza_max": 18.1,
+"lcl_agl_km": 0.504,
+"lcl_loc": "cells",
+"era5_ll": [
+103.176,
+14.516
+],
+"t2m_c": 28.4,
+"td2m_c": 24.3,
+"metar": "VTBD",
+"metar_dist_km": 285.0,
+"metar_lcl_km": 0.375,
+"base_msl_km": 0.633,
+"share_pct": {
+"measured": 9.0,
+"blind": 2.9,
+"gap": 0.2,
+"inferred": 4.3,
+"modis_only": 83.5
+},
+"modis_cloud_cols": 4285,
+"modis_cloud_echo_cols": 136,
+"cells": {
+"ll": [
+103.18,
+14.52
+],
+"dist_med_km": 236.0,
+"dist_max_km": 373.0,
+"tha_pct": 60.3,
+"sea_pct": 0.0,
+"nbr_pct": 39.7
+},
+"same_gpm_granule": [],
+"data_bytes": 158648,
+"bin_bytes": 89871,
+"n_runs": 883,
+"case3d": false
+},
+{
+"pair": "20231012_0252_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-10-12 02:52:55",
+"t_modis_local": "2023-10-12 09:52",
+"t_dpr_utc": "2023-10-12 02:48:33",
+"t_dpr_local": "2023-10-12 09:48",
+"dt_min": 4.4,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20231012-S014413-E031644.054659.V07B.HDF5",
+"gpm_orbit": "054659",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/285/2A.GPM.DPR.V9-20211125.20231012-S014413-E031644.054659.V07B.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023285.0250.061.2023285133713.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/285/MOD06_L2.A2023285.0250.061.2023285133713.hdf"
+],
+"ns": 132,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.8423,
+17.9932
+],
+"origin_map": [
+-395.5,
+499.6
+],
+"bbox": [
+94.58,
+14.811,
+99.048,
+21.194
+],
+"fp_km": [
+5.11,
+4.94
+],
+"n_cells": 0,
+"n_cells_all": 0,
+"own_fp_pct": 93.2,
+"gap_km": null,
+"cth_km": null,
+"et_km": null,
+"r": null,
+"dbz_max": 45.1,
+"vza_med": null,
+"vza_min": null,
+"vza_max": null,
+"parallax_med_km": null,
+"lza_max": 18.2,
+"lcl_agl_km": 0.06,
+"lcl_loc": "bbox",
+"era5_ll": [
+96.815,
+18.0
+],
+"t2m_c": 27.4,
+"td2m_c": 26.9,
+"metar": "VTCL",
+"metar_dist_km": 286.0,
+"metar_lcl_km": 0.375,
+"base_msl_km": 0.158,
+"share_pct": {
+"measured": 63.2,
+"blind": 16.1,
+"gap": 8.0,
+"inferred": 0.0,
+"modis_only": 12.6
+},
+"modis_cloud_cols": 451,
+"modis_cloud_echo_cols": 1,
+"cells": null,
+"same_gpm_granule": [
+"20231012_0253_terra_central",
+"20231012_0255_terra_south"
+],
+"data_bytes": 188773,
+"bin_bytes": 125168,
+"n_runs": 4336,
+"case3d": false
+},
+{
+"pair": "20231012_0253_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-10-12 02:53:52",
+"t_modis_local": "2023-10-12 09:53",
+"t_dpr_utc": "2023-10-12 02:49:40",
+"t_dpr_local": "2023-10-12 09:49",
+"dt_min": 4.2,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20231012-S014413-E031644.054659.V07B.HDF5",
+"gpm_orbit": "054659",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/285/2A.GPM.DPR.V9-20211125.20231012-S014413-E031644.054659.V07B.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023285.0250.061.2023285133713.hdf",
+"MOD06_L2.A2023285.0255.061.2023285133354.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/285/MOD06_L2.A2023285.0250.061.2023285133713.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/285/MOD06_L2.A2023285.0255.061.2023285133354.hdf"
+],
+"ns": 133,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.5634,
+14.0393
+],
+"origin_map": [
+-209.4,
+60.0
+],
+"bbox": [
+96.369,
+10.832,
+100.713,
+17.263
+],
+"fp_km": [
+5.1,
+4.94
+],
+"n_cells": 291,
+"n_cells_all": 299,
+"own_fp_pct": 63.2,
+"gap_km": 6.649,
+"cth_km": 13.772,
+"et_km": 7.123,
+"r": 0.56,
+"dbz_max": 43.9,
+"vza_med": 59.9,
+"vza_min": 58.0,
+"vza_max": 63.4,
+"parallax_med_km": 25.4,
+"lza_max": 18.2,
+"lcl_agl_km": 0.246,
+"lcl_loc": "cells",
+"era5_ll": [
+99.608,
+13.318
+],
+"t2m_c": 26.8,
+"td2m_c": 24.8,
+"metar": "VTBD",
+"metar_dist_km": 127.0,
+"metar_lcl_km": 0.125,
+"base_msl_km": 0.253,
+"share_pct": {
+"measured": 14.8,
+"blind": 3.8,
+"gap": 2.3,
+"inferred": 16.4,
+"modis_only": 62.8
+},
+"modis_cloud_cols": 4627,
+"modis_cloud_echo_cols": 349,
+"cells": {
+"ll": [
+99.6,
+13.32
+],
+"dist_med_km": 205.0,
+"dist_max_km": 291.0,
+"tha_pct": 95.5,
+"sea_pct": 2.1,
+"nbr_pct": 2.4
+},
+"same_gpm_granule": [
+"20231012_0252_terra_north",
+"20231012_0255_terra_south"
+],
+"data_bytes": 195614,
+"bin_bytes": 118637,
+"n_runs": 2873,
+"case3d": false
+},
+{
+"pair": "20231012_0255_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2566,
+"t_modis_utc": "2023-10-12 02:55:48",
+"t_modis_local": "2023-10-12 09:55",
+"t_dpr_utc": "2023-10-12 02:50:55",
+"t_dpr_local": "2023-10-12 09:50",
+"dt_min": 4.9,
+"boost": "before",
+"gpm_granule": "2A.GPM.DPR.V9-20211125.20231012-S014413-E031644.054659.V07B.HDF5",
+"gpm_orbit": "054659",
+"gpm_version": "V07B",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/285/2A.GPM.DPR.V9-20211125.20231012-S014413-E031644.054659.V07B.HDF5",
+"modis_granules": [
+"MOD06_L2.A2023285.0255.061.2023285133354.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2023/285/MOD06_L2.A2023285.0255.061.2023285133354.hdf"
+],
+"ns": 150,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.4013,
+9.6138
+],
+"origin_map": [
+-10.7,
+-432.1
+],
+"bbox": [
+98.124,
+6.053,
+102.642,
+13.191
+],
+"fp_km": [
+5.09,
+4.94
+],
+"n_cells": 532,
+"n_cells_all": 534,
+"own_fp_pct": 91.9,
+"gap_km": 4.247,
+"cth_km": 10.403,
+"et_km": 6.156,
+"r": 0.48,
+"dbz_max": 47.0,
+"vza_med": 53.2,
+"vza_min": 42.1,
+"vza_max": 59.7,
+"parallax_med_km": 14.8,
+"lza_max": 18.2,
+"lcl_agl_km": 0.361,
+"lcl_loc": "cells",
+"era5_ll": [
+100.618,
+10.072
+],
+"t2m_c": 27.3,
+"td2m_c": 24.4,
+"metar": "VTSB",
+"metar_dist_km": 192.0,
+"metar_lcl_km": 0.625,
+"base_msl_km": 0.343,
+"share_pct": {
+"measured": 20.2,
+"blind": 4.0,
+"gap": 3.1,
+"inferred": 14.9,
+"modis_only": 57.8
+},
+"modis_cloud_cols": 6350,
+"modis_cloud_echo_cols": 632,
+"cells": {
+"ll": [
+100.62,
+10.07
+],
+"dist_med_km": 199.0,
+"dist_max_km": 406.0,
+"tha_pct": 8.8,
+"sea_pct": 91.2,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20231012_0252_terra_north",
+"20231012_0253_terra_central"
+],
+"data_bytes": 235874,
+"bin_bytes": 142220,
+"n_runs": 4924,
+"case3d": false
+},
+{
+"pair": "20231109_0738_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-11-09 07:38:23",
+"t_modis_local": "2023-11-09 14:38",
+"t_dpr_utc": "2023-11-09 07:26:37",
+"t_dpr_local": "2023-11-09 14:26",
+"dt_min": 11.8,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20231109-S070027-E083343.055098.V07C.HDF5",
+"gpm_orbit": "055098",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/313/2A.GPM.DPR.V9-20240130.20231109-S070027-E083343.055098.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023313.0735.061.2023313193525.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/313/MYD06_L2.A2023313.0735.061.2023313193525.hdf"
+],
+"ns": 134,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.9314,
+9.9959
+],
+"origin_map": [
+-385.8,
+-389.6
+],
+"bbox": [
+94.719,
+6.769,
+99.166,
+13.212
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 631,
+"n_cells_all": 631,
+"own_fp_pct": 97.9,
+"gap_km": 6.708,
+"cth_km": 13.512,
+"et_km": 6.804,
+"r": 0.46,
+"dbz_max": 52.0,
+"vza_med": 30.7,
+"vza_min": 24.3,
+"vza_max": 51.0,
+"parallax_med_km": 8.4,
+"lza_max": 18.2,
+"lcl_agl_km": 0.413,
+"lcl_loc": "cells",
+"era5_ll": [
+96.765,
+7.937
+],
+"t2m_c": 27.5,
+"td2m_c": 24.2,
+"metar": "VTSB",
+"metar_dist_km": 294.0,
+"metar_lcl_km": 0.75,
+"base_msl_km": 0.377,
+"share_pct": {
+"measured": 24.8,
+"blind": 4.7,
+"gap": 2.5,
+"inferred": 21.7,
+"modis_only": 46.4
+},
+"modis_cloud_cols": 5618,
+"modis_cloud_echo_cols": 708,
+"cells": {
+"ll": [
+96.77,
+7.94
+],
+"dist_med_km": 361.0,
+"dist_max_km": 453.0,
+"tha_pct": 0.0,
+"sea_pct": 96.0,
+"nbr_pct": 4.0
+},
+"same_gpm_granule": [
+"20231109_0739_aqua_central",
+"20231109_0741_aqua_north"
+],
+"data_bytes": 210932,
+"bin_bytes": 141776,
+"n_runs": 7344,
+"case3d": false
+},
+{
+"pair": "20231109_0739_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-11-09 07:39:34",
+"t_modis_local": "2023-11-09 14:39",
+"t_dpr_utc": "2023-11-09 07:28:00",
+"t_dpr_local": "2023-11-09 14:28",
+"dt_min": 11.6,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20231109-S070027-E083343.055098.V07C.HDF5",
+"gpm_orbit": "055098",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/313/2A.GPM.DPR.V9-20240130.20231109-S070027-E083343.055098.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023313.0735.061.2023313193525.hdf",
+"MYD06_L2.A2023313.0740.061.2023313193331.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/313/MYD06_L2.A2023313.0735.061.2023313193525.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/313/MYD06_L2.A2023313.0740.061.2023313193331.hdf"
+],
+"ns": 141,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.9688,
+14.8734
+],
+"origin_map": [
+-165.6,
+152.7
+],
+"bbox": [
+96.636,
+11.507,
+101.341,
+18.231
+],
+"fp_km": [
+5.54,
+4.9
+],
+"n_cells": 97,
+"n_cells_all": 141,
+"own_fp_pct": 63.4,
+"gap_km": 7.054,
+"cth_km": 11.933,
+"et_km": 4.879,
+"r": 0.22,
+"dbz_max": 44.0,
+"vza_med": 50.8,
+"vza_min": 47.3,
+"vza_max": 60.7,
+"parallax_med_km": 16.7,
+"lza_max": 18.2,
+"lcl_agl_km": 0.742,
+"lcl_loc": "cells",
+"era5_ll": [
+98.95,
+13.908
+],
+"t2m_c": 30.8,
+"td2m_c": 24.9,
+"metar": "VTBD",
+"metar_dist_km": 179.0,
+"metar_lcl_km": 0.625,
+"base_msl_km": 0.801,
+"share_pct": {
+"measured": 4.0,
+"blind": 1.4,
+"gap": 0.5,
+"inferred": 8.0,
+"modis_only": 86.2
+},
+"modis_cloud_cols": 6267,
+"modis_cloud_echo_cols": 149,
+"cells": {
+"ll": [
+99.0,
+13.33
+],
+"dist_med_km": 292.0,
+"dist_max_km": 347.0,
+"tha_pct": 35.1,
+"sea_pct": 0.0,
+"nbr_pct": 64.9
+},
+"same_gpm_granule": [
+"20231109_0738_aqua_south",
+"20231109_0741_aqua_north"
+],
+"data_bytes": 202151,
+"bin_bytes": 114639,
+"n_runs": 819,
+"case3d": false
+},
+{
+"pair": "20231109_0741_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-11-09 07:41:16",
+"t_modis_local": "2023-11-09 14:41",
+"t_dpr_utc": "2023-11-09 07:29:00",
+"t_dpr_local": "2023-11-09 14:29",
+"dt_min": 12.3,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20231109-S070027-E083343.055098.V07C.HDF5",
+"gpm_orbit": "055098",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/313/2A.GPM.DPR.V9-20240130.20231109-S070027-E083343.055098.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023313.0735.061.2023313193525.hdf",
+"MYD06_L2.A2023313.0740.061.2023313193331.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/313/MYD06_L2.A2023313.0735.061.2023313193525.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/313/MYD06_L2.A2023313.0740.061.2023313193331.hdf"
+],
+"ns": 150,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.4917,
+18.346
+],
+"origin_map": [
+-0.9,
+538.9
+],
+"bbox": [
+98.016,
+14.801,
+103.025,
+21.883
+],
+"fp_km": [
+5.55,
+4.9
+],
+"n_cells": 131,
+"n_cells_all": 134,
+"own_fp_pct": 84.3,
+"gap_km": 2.667,
+"cth_km": 7.271,
+"et_km": 4.603,
+"r": 0.09,
+"dbz_max": 42.4,
+"vza_med": 62.4,
+"vza_min": 51.8,
+"vza_max": 64.9,
+"parallax_med_km": 11.4,
+"lza_max": 18.3,
+"lcl_agl_km": 1.743,
+"lcl_loc": "cells",
+"era5_ll": [
+100.729,
+18.637
+],
+"t2m_c": 35.0,
+"td2m_c": 21.1,
+"metar": "VTCL",
+"metar_dist_km": 135.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 2.209,
+"share_pct": {
+"measured": 4.8,
+"blind": 0.2,
+"gap": 0.0,
+"inferred": 5.2,
+"modis_only": 89.7
+},
+"modis_cloud_cols": 6228,
+"modis_cloud_echo_cols": 145,
+"cells": {
+"ll": [
+100.96,
+18.68
+],
+"dist_med_km": 186.0,
+"dist_max_km": 340.0,
+"tha_pct": 60.3,
+"sea_pct": 0.0,
+"nbr_pct": 39.7
+},
+"same_gpm_granule": [
+"20231109_0738_aqua_south",
+"20231109_0739_aqua_central"
+],
+"data_bytes": 220779,
+"bin_bytes": 121470,
+"n_runs": 774,
+"case3d": false
+},
+{
+"pair": "20231219_0728_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2566,
+"t_modis_utc": "2023-12-19 07:28:37",
+"t_modis_local": "2023-12-19 14:28",
+"t_dpr_utc": "2023-12-19 07:14:03",
+"t_dpr_local": "2023-12-19 14:14",
+"dt_min": 14.6,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20231219-S060643-E073959.055715.V07C.HDF5",
+"gpm_orbit": "055715",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2023/353/2A.GPM.DPR.V9-20240130.20231219-S060643-E073959.055715.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2023353.0725.061.2023353200501.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2023/353/MYD06_L2.A2023353.0725.061.2023353200501.hdf"
+],
+"ns": 143,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.8935,
+9.2214
+],
+"origin_map": [
+-281.8,
+-475.8
+],
+"bbox": [
+95.591,
+5.809,
+100.174,
+12.622
+],
+"fp_km": [
+5.54,
+4.9
+],
+"n_cells": 247,
+"n_cells_all": 247,
+"own_fp_pct": 100.0,
+"gap_km": 5.112,
+"cth_km": 9.76,
+"et_km": 4.648,
+"r": 0.22,
+"dbz_max": 45.4,
+"vza_med": 27.4,
+"vza_min": 17.9,
+"vza_max": 31.5,
+"parallax_med_km": 5.6,
+"lza_max": 18.2,
+"lcl_agl_km": 0.964,
+"lcl_loc": "cells",
+"era5_ll": [
+99.481,
+7.375
+],
+"t2m_c": 31.6,
+"td2m_c": 23.9,
+"metar": "VTSB",
+"metar_dist_km": 199.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 0.935,
+"share_pct": {
+"measured": 20.1,
+"blind": 4.5,
+"gap": 0.2,
+"inferred": 29.6,
+"modis_only": 45.6
+},
+"modis_cloud_cols": 2537,
+"modis_cloud_echo_cols": 270,
+"cells": {
+"ll": [
+99.48,
+7.38
+],
+"dist_med_km": 237.0,
+"dist_max_km": 318.0,
+"tha_pct": 62.8,
+"sea_pct": 37.2,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [],
+"data_bytes": 189004,
+"bin_bytes": 119552,
+"n_runs": 1488,
+"case3d": false
+},
+{
+"pair": "20240129_0755_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-01-29 07:55:51",
+"t_modis_local": "2024-01-29 14:55",
+"t_dpr_utc": "2024-01-29 07:57:13",
+"t_dpr_local": "2024-01-29 14:57",
+"dt_min": -1.4,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240129-S073109-E090423.056349.V07C.HDF5",
+"gpm_orbit": "056349",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/029/2A.GPM.DPR.V9-20240130.20240129-S073109-E090423.056349.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024029.0750.061.2024030074436.hdf",
+"MYD06_L2.A2024029.0755.061.2024030080311.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/029/MYD06_L2.A2024029.0750.061.2024030074436.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/029/MYD06_L2.A2024029.0755.061.2024030080311.hdf"
+],
+"ns": 148,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.2721,
+9.6839
+],
+"origin_map": [
+-240.9,
+-424.3
+],
+"bbox": [
+95.948,
+6.171,
+100.621,
+13.186
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 118,
+"n_cells_all": 118,
+"own_fp_pct": 92.6,
+"gap_km": 0.522,
+"cth_km": 4.321,
+"et_km": 3.799,
+"r": 0.82,
+"dbz_max": 43.4,
+"vza_med": 63.6,
+"vza_min": 60.2,
+"vza_max": 65.3,
+"parallax_med_km": 7.1,
+"lza_max": 16.6,
+"lcl_agl_km": 0.411,
+"lcl_loc": "cells",
+"era5_ll": [
+99.64,
+11.488
+],
+"t2m_c": 27.1,
+"td2m_c": 23.8,
+"metar": "VTSB",
+"metar_dist_km": 267.0,
+"metar_lcl_km": 1.625,
+"base_msl_km": 0.383,
+"share_pct": {
+"measured": 12.9,
+"blind": 5.9,
+"gap": 0.3,
+"inferred": 2.6,
+"modis_only": 78.3
+},
+"modis_cloud_cols": 2854,
+"modis_cloud_echo_cols": 125,
+"cells": {
+"ll": [
+99.64,
+11.49
+],
+"dist_med_km": 226.0,
+"dist_max_km": 256.0,
+"tha_pct": 44.1,
+"sea_pct": 50.0,
+"nbr_pct": 5.9
+},
+"same_gpm_granule": [
+"20240129_0757_aqua_central"
+],
+"data_bytes": 192294,
+"bin_bytes": 119537,
+"n_runs": 701,
+"case3d": false
+},
+{
+"pair": "20240129_0757_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-01-29 07:57:02",
+"t_modis_local": "2024-01-29 14:57",
+"t_dpr_utc": "2024-01-29 07:58:37",
+"t_dpr_local": "2024-01-29 14:58",
+"dt_min": -1.6,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240129-S073109-E090423.056349.V07C.HDF5",
+"gpm_orbit": "056349",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/029/2A.GPM.DPR.V9-20240130.20240129-S073109-E090423.056349.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024029.0755.061.2024030080311.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/029/MYD06_L2.A2024029.0755.061.2024030080311.hdf"
+],
+"ns": 154,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.3126,
+14.5827
+],
+"origin_map": [
+-20.3,
+120.4
+],
+"bbox": [
+97.875,
+10.952,
+102.795,
+18.204
+],
+"fp_km": [
+5.54,
+4.9
+],
+"n_cells": 0,
+"n_cells_all": 79,
+"own_fp_pct": 87.0,
+"gap_km": null,
+"cth_km": null,
+"et_km": null,
+"r": null,
+"dbz_max": 43.4,
+"vza_med": null,
+"vza_min": null,
+"vza_max": null,
+"parallax_med_km": null,
+"lza_max": 18.3,
+"lcl_agl_km": 0.412,
+"lcl_loc": "cells",
+"era5_ll": [
+99.855,
+11.56
+],
+"t2m_c": 27.1,
+"td2m_c": 23.8,
+"metar": "VTBD",
+"metar_dist_km": 275.0,
+"metar_lcl_km": 1.625,
+"base_msl_km": 0.474,
+"share_pct": {
+"measured": 10.4,
+"blind": 4.6,
+"gap": 0.3,
+"inferred": 1.9,
+"modis_only": 82.8
+},
+"modis_cloud_cols": 2354,
+"modis_cloud_echo_cols": 86,
+"cells": null,
+"same_gpm_granule": [
+"20240129_0755_aqua_south"
+],
+"data_bytes": 235094,
+"bin_bytes": 123461,
+"n_runs": 545,
+"case3d": false
+},
+{
+"pair": "20240309_0734_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-03-09 07:34:42",
+"t_modis_local": "2024-03-09 14:34",
+"t_dpr_utc": "2024-03-09 07:35:05",
+"t_dpr_local": "2024-03-09 14:35",
+"dt_min": -0.4,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240309-S062755-E080111.056966.V07C.HDF5",
+"gpm_orbit": "056966",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/069/2A.GPM.DPR.V9-20240130.20240309-S062755-E080111.056966.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024069.0730.061.2024069195850.hdf",
+"MYD06_L2.A2024069.0735.061.2024069195036.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/069/MYD06_L2.A2024069.0730.061.2024069195850.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/069/MYD06_L2.A2024069.0735.061.2024069195036.hdf"
+],
+"ns": 141,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.4463,
+9.8428
+],
+"origin_map": [
+102.3,
+-406.7
+],
+"bbox": [
+99.155,
+6.472,
+103.714,
+13.202
+],
+"fp_km": [
+5.52,
+4.9
+],
+"n_cells": 62,
+"n_cells_all": 91,
+"own_fp_pct": 86.1,
+"gap_km": 9.439,
+"cth_km": 13.346,
+"et_km": 3.907,
+"r": 0.01,
+"dbz_max": 44.3,
+"vza_med": 41.1,
+"vza_min": 39.7,
+"vza_max": 43.1,
+"parallax_med_km": 12.9,
+"lza_max": 18.3,
+"lcl_agl_km": 0.514,
+"lcl_loc": "cells",
+"era5_ll": [
+100.292,
+11.648
+],
+"t2m_c": 28.8,
+"td2m_c": 24.7,
+"metar": "VTSB",
+"metar_dist_km": 306.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.494,
+"share_pct": {
+"measured": 2.3,
+"blind": 0.8,
+"gap": 0.0,
+"inferred": 8.2,
+"modis_only": 88.7
+},
+"modis_cloud_cols": 6214,
+"modis_cloud_echo_cols": 103,
+"cells": {
+"ll": [
+100.23,
+11.5
+],
+"dist_med_km": 237.0,
+"dist_max_km": 287.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20240309_0736_aqua_central"
+],
+"data_bytes": 185228,
+"bin_bytes": 113284,
+"n_runs": 548,
+"case3d": false
+},
+{
+"pair": "20240309_0736_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-03-09 07:36:37",
+"t_modis_local": "2024-03-09 14:36",
+"t_dpr_utc": "2024-03-09 07:33:50",
+"t_dpr_local": "2024-03-09 14:33",
+"dt_min": 2.8,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240309-S062755-E080111.056966.V07C.HDF5",
+"gpm_orbit": "056966",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/069/2A.GPM.DPR.V9-20240130.20240309-S062755-E080111.056966.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024069.0735.061.2024069195036.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/069/MYD06_L2.A2024069.0735.061.2024069195036.hdf"
+],
+"ns": 146,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+99.602,
+14.2735
+],
+"origin_map": [
+-97.1,
+86.0
+],
+"bbox": [
+97.197,
+10.805,
+101.966,
+17.733
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 46,
+"n_cells_all": 98,
+"own_fp_pct": 89.5,
+"gap_km": 11.183,
+"cth_km": 15.444,
+"et_km": 4.261,
+"r": 0.06,
+"dbz_max": 44.3,
+"vza_med": 45.7,
+"vza_min": 32.5,
+"vza_max": 48.7,
+"parallax_med_km": 16.0,
+"lza_max": 18.3,
+"lcl_agl_km": 0.457,
+"lcl_loc": "cells",
+"era5_ll": [
+100.309,
+11.882
+],
+"t2m_c": 28.5,
+"td2m_c": 24.9,
+"metar": "VTBD",
+"metar_dist_km": 229.0,
+"metar_lcl_km": 1.625,
+"base_msl_km": 0.481,
+"share_pct": {
+"measured": 2.1,
+"blind": 0.8,
+"gap": 0.0,
+"inferred": 8.0,
+"modis_only": 89.1
+},
+"modis_cloud_cols": 6707,
+"modis_cloud_echo_cols": 110,
+"cells": {
+"ll": [
+100.77,
+12.95
+],
+"dist_med_km": 214.0,
+"dist_max_km": 294.0,
+"tha_pct": 60.9,
+"sea_pct": 32.6,
+"nbr_pct": 6.5
+},
+"same_gpm_granule": [
+"20240309_0734_aqua_south"
+],
+"data_bytes": 212898,
+"bin_bytes": 117384,
+"n_runs": 584,
+"case3d": false
+},
+{
+"pair": "20240321_0352_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2567,
+"t_modis_utc": "2024-03-21 03:52:46",
+"t_modis_local": "2024-03-21 10:52",
+"t_dpr_utc": "2024-03-21 04:01:47",
+"t_dpr_local": "2024-03-21 11:01",
+"dt_min": -9.0,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240321-S025559-E042913.057149.V07C.HDF5",
+"gpm_orbit": "057149",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/081/2A.GPM.DPR.V9-20240130.20240321-S025559-E042913.057149.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2024081.0350.061.2024081231407.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/081/MOD06_L2.A2024081.0350.061.2024081231407.hdf"
+],
+"ns": 160,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.1746,
+14.5171
+],
+"origin_map": [
+72.9,
+113.1
+],
+"bbox": [
+98.65,
+10.74,
+103.638,
+18.313
+],
+"fp_km": [
+5.54,
+4.9
+],
+"n_cells": 31,
+"n_cells_all": 109,
+"own_fp_pct": 95.5,
+"gap_km": 3.259,
+"cth_km": 9.719,
+"et_km": 6.46,
+"r": 0.83,
+"dbz_max": 42.4,
+"vza_med": 62.5,
+"vza_min": 62.2,
+"vza_max": 65.2,
+"parallax_med_km": 20.1,
+"lza_max": 18.2,
+"lcl_agl_km": 0.417,
+"lcl_loc": "cells",
+"era5_ll": [
+101.59,
+11.378
+],
+"t2m_c": 27.1,
+"td2m_c": 23.7,
+"metar": "VTBD",
+"metar_dist_km": 302.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 0.456,
+"share_pct": {
+"measured": 7.5,
+"blind": 2.9,
+"gap": 1.1,
+"inferred": 2.3,
+"modis_only": 86.2
+},
+"modis_cloud_cols": 5684,
+"modis_cloud_echo_cols": 118,
+"cells": {
+"ll": [
+101.04,
+11.96
+],
+"dist_med_km": 282.0,
+"dist_max_km": 347.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20240321_0353_terra_south"
+],
+"data_bytes": 248087,
+"bin_bytes": 129580,
+"n_runs": 828,
+"case3d": false
+},
+{
+"pair": "20240321_0353_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2567,
+"t_modis_utc": "2024-03-21 03:53:58",
+"t_modis_local": "2024-03-21 10:53",
+"t_dpr_utc": "2024-03-21 04:02:47",
+"t_dpr_local": "2024-03-21 11:02",
+"dt_min": -8.8,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240321-S025559-E042913.057149.V07C.HDF5",
+"gpm_orbit": "057149",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/081/2A.GPM.DPR.V9-20240130.20240321-S025559-E042913.057149.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2024081.0350.061.2024081231407.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/081/MOD06_L2.A2024081.0350.061.2024081231407.hdf"
+],
+"ns": 83,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.641,
+11.0289
+],
+"origin_map": [
+231.5,
+-274.8
+],
+"bbox": [
+100.843,
+8.821,
+104.418,
+13.253
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 87,
+"n_cells_all": 118,
+"own_fp_pct": 65.3,
+"gap_km": 0.364,
+"cth_km": 4.792,
+"et_km": 4.428,
+"r": 0.4,
+"dbz_max": 46.7,
+"vza_med": 64.8,
+"vza_min": 63.9,
+"vza_max": 65.2,
+"parallax_med_km": 10.5,
+"lza_max": 18.2,
+"lcl_agl_km": 0.361,
+"lcl_loc": "cells",
+"era5_ll": [
+101.602,
+11.357
+],
+"t2m_c": 26.4,
+"td2m_c": 23.5,
+"metar": "VTSB",
+"metar_dist_km": 365.0,
+"metar_lcl_km": 1.625,
+"base_msl_km": 0.344,
+"share_pct": {
+"measured": 30.3,
+"blind": 12.0,
+"gap": 4.3,
+"inferred": 8.9,
+"modis_only": 44.5
+},
+"modis_cloud_cols": 710,
+"modis_cloud_echo_cols": 129,
+"cells": {
+"ll": [
+101.65,
+11.15
+],
+"dist_med_km": 302.0,
+"dist_max_km": 345.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20240321_0352_terra_central"
+],
+"data_bytes": 104507,
+"bin_bytes": 69667,
+"n_runs": 919,
+"case3d": false
+},
+{
+"pair": "20240425_0703_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-04-25 07:03:28",
+"t_modis_local": "2024-04-25 14:03",
+"t_dpr_utc": "2024-04-25 07:13:21",
+"t_dpr_local": "2024-04-25 14:13",
+"dt_min": -9.9,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240425-S064437-E081753.057692.V07C.HDF5",
+"gpm_orbit": "057692",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/116/2A.GPM.DPR.V9-20240130.20240425-S064437-E081753.057692.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024116.0700.061.2024116215022.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/116/MYD06_L2.A2024116.0700.061.2024116215022.hdf"
+],
+"ns": 138,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.1387,
+18.9552
+],
+"origin_map": [
+-363.4,
+606.6
+],
+"bbox": [
+94.753,
+15.654,
+99.576,
+22.249
+],
+"fp_km": [
+5.57,
+4.89
+],
+"n_cells": 167,
+"n_cells_all": 167,
+"own_fp_pct": 100.0,
+"gap_km": 1.466,
+"cth_km": 9.8,
+"et_km": 8.334,
+"r": 0.44,
+"dbz_max": 49.7,
+"vza_med": 39.2,
+"vza_min": 31.8,
+"vza_max": 43.2,
+"parallax_med_km": 8.4,
+"lza_max": 18.2,
+"lcl_agl_km": 2.243,
+"lcl_loc": "cells",
+"era5_ll": [
+97.943,
+19.991
+],
+"t2m_c": 36.5,
+"td2m_c": 18.6,
+"metar": "VTCL",
+"metar_dist_km": 252.0,
+"metar_lcl_km": 2.25,
+"base_msl_km": 2.742,
+"share_pct": {
+"measured": 36.5,
+"blind": 0.2,
+"gap": 10.6,
+"inferred": 13.4,
+"modis_only": 39.3
+},
+"modis_cloud_cols": 3950,
+"modis_cloud_echo_cols": 195,
+"cells": {
+"ll": [
+97.94,
+19.99
+],
+"dist_med_km": 241.0,
+"dist_max_km": 431.0,
+"tha_pct": 23.4,
+"sea_pct": 0.0,
+"nbr_pct": 76.6
+},
+"same_gpm_granule": [],
+"data_bytes": 178619,
+"bin_bytes": 115362,
+"n_runs": 1434,
+"case3d": false
+},
+{
+"pair": "20240612_0407_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2567,
+"t_modis_utc": "2024-06-12 04:07:49",
+"t_modis_local": "2024-06-12 11:07",
+"t_dpr_utc": "2024-06-12 04:17:06",
+"t_dpr_local": "2024-06-12 11:17",
+"dt_min": -9.3,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240612-S031203-E044516.058431.V07C.HDF5",
+"gpm_orbit": "058431",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/164/2A.GPM.DPR.V9-20240130.20240612-S031203-E044516.058431.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2024164.0405.061.2024166155647.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/164/MOD06_L2.A2024164.0405.061.2024166155647.hdf"
+],
+"ns": 94,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.3734,
+17.1613
+],
+"origin_map": [
+-446.2,
+407.1
+],
+"bbox": [
+94.407,
+14.73,
+98.306,
+19.611
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 360,
+"n_cells_all": 360,
+"own_fp_pct": 100.0,
+"gap_km": 8.336,
+"cth_km": 11.128,
+"et_km": 2.792,
+"r": 0.11,
+"dbz_max": 44.6,
+"vza_med": 61.2,
+"vza_min": 54.7,
+"vza_max": 64.3,
+"parallax_med_km": 21.3,
+"lza_max": 18.3,
+"lcl_agl_km": 0.398,
+"lcl_loc": "cells",
+"era5_ll": [
+96.728,
+17.413
+],
+"t2m_c": 29.5,
+"td2m_c": 26.3,
+"metar": "VTCL",
+"metar_dist_km": 309.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 0.363,
+"share_pct": {
+"measured": 9.0,
+"blind": 4.5,
+"gap": 0.6,
+"inferred": 27.9,
+"modis_only": 58.0
+},
+"modis_cloud_cols": 3833,
+"modis_cloud_echo_cols": 388,
+"cells": {
+"ll": [
+96.73,
+17.41
+],
+"dist_med_km": 329.0,
+"dist_max_km": 486.0,
+"tha_pct": 0.0,
+"sea_pct": 18.3,
+"nbr_pct": 81.7
+},
+"same_gpm_granule": [],
+"data_bytes": 125535,
+"bin_bytes": 83951,
+"n_runs": 2051,
+"case3d": false
+},
+{
+"pair": "20240617_0234_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2567,
+"t_modis_utc": "2024-06-17 02:34:05",
+"t_modis_local": "2024-06-17 09:34",
+"t_dpr_utc": "2024-06-17 02:21:03",
+"t_dpr_local": "2024-06-17 09:21",
+"dt_min": 13.0,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240617-S011648-E025000.058507.V07C.HDF5",
+"gpm_orbit": "058507",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/169/2A.GPM.DPR.V9-20240130.20240617-S011648-E025000.058507.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2024169.0230.061.2024170160532.hdf",
+"MOD06_L2.A2024169.0235.061.2024170160510.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/169/MOD06_L2.A2024169.0230.061.2024170160532.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/169/MOD06_L2.A2024169.0235.061.2024170160510.hdf"
+],
+"ns": 92,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.631,
+19.8958
+],
+"origin_map": [
+230.4,
+711.2
+],
+"bbox": [
+100.636,
+17.504,
+104.588,
+22.306
+],
+"fp_km": [
+5.52,
+4.9
+],
+"n_cells": 51,
+"n_cells_all": 51,
+"own_fp_pct": 100.0,
+"gap_km": 5.948,
+"cth_km": 12.468,
+"et_km": 6.52,
+"r": 0.02,
+"dbz_max": 30.3,
+"vza_med": 57.9,
+"vza_min": 56.8,
+"vza_max": 63.9,
+"parallax_med_km": 19.9,
+"lza_max": 18.3,
+"lcl_agl_km": 0.157,
+"lcl_loc": "cells",
+"era5_ll": [
+102.877,
+21.654
+],
+"t2m_c": 25.1,
+"td2m_c": 23.9,
+"metar": "VTCL",
+"metar_dist_km": 515.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.938,
+"share_pct": {
+"measured": 2.6,
+"blind": 1.4,
+"gap": 0.5,
+"inferred": 4.2,
+"modis_only": 91.4
+},
+"modis_cloud_cols": 4016,
+"modis_cloud_echo_cols": 63,
+"cells": {
+"ll": [
+102.88,
+21.65
+],
+"dist_med_km": 498.0,
+"dist_max_km": 532.0,
+"tha_pct": 0.0,
+"sea_pct": 0.0,
+"nbr_pct": 100.0
+},
+"same_gpm_granule": [],
+"data_bytes": 121445,
+"bin_bytes": 73793,
+"n_runs": 333,
+"case3d": false
+},
+{
+"pair": "20240718_0649_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-07-18 06:49:07",
+"t_modis_local": "2024-07-18 13:49",
+"t_dpr_utc": "2024-07-18 06:34:25",
+"t_dpr_local": "2024-07-18 13:34",
+"dt_min": 14.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240718-S060820-E074132.058989.V07C.HDF5",
+"gpm_orbit": "058989",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/200/2A.GPM.DPR.V9-20240130.20240718-S060820-E074132.058989.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024200.0645.061.2024200193846.hdf",
+"MYD06_L2.A2024200.0650.061.2024200193945.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/200/MYD06_L2.A2024200.0645.061.2024200193846.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/200/MYD06_L2.A2024200.0650.061.2024200193945.hdf"
+],
+"ns": 148,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.3607,
+9.6687
+],
+"origin_map": [
+-231.3,
+-426.0
+],
+"bbox": [
+96.041,
+6.156,
+100.704,
+13.17
+],
+"fp_km": [
+5.5,
+4.91
+],
+"n_cells": 1788,
+"n_cells_all": 1788,
+"own_fp_pct": 100.0,
+"gap_km": 8.311,
+"cth_km": 14.733,
+"et_km": 6.422,
+"r": 0.27,
+"dbz_max": 55.9,
+"vza_med": 62.9,
+"vza_min": 57.5,
+"vza_max": 65.2,
+"parallax_med_km": 28.4,
+"lza_max": 18.3,
+"lcl_agl_km": 0.336,
+"lcl_loc": "cells",
+"era5_ll": [
+99.376,
+11.535
+],
+"t2m_c": 27.2,
+"td2m_c": 24.5,
+"metar": "VTSB",
+"metar_dist_km": 268.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 0.308,
+"share_pct": {
+"measured": 44.3,
+"blind": 8.7,
+"gap": 4.9,
+"inferred": 39.1,
+"modis_only": 3.1
+},
+"modis_cloud_cols": 2479,
+"modis_cloud_echo_cols": 1910,
+"cells": {
+"ll": [
+99.38,
+11.53
+],
+"dist_med_km": 234.0,
+"dist_max_km": 415.0,
+"tha_pct": 28.5,
+"sea_pct": 43.7,
+"nbr_pct": 27.8
+},
+"same_gpm_granule": [],
+"data_bytes": 358864,
+"bin_bytes": 244032,
+"n_runs": 25600,
+"case3d": false
+},
+{
+"pair": "20240801_0319_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2567,
+"t_modis_utc": "2024-08-01 03:19:11",
+"t_modis_local": "2024-08-01 10:19",
+"t_dpr_utc": "2024-08-01 03:07:30",
+"t_dpr_local": "2024-08-01 10:07",
+"dt_min": 11.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240801-S023810-E041123.059203.V07C.HDF5",
+"gpm_orbit": "059203",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/214/2A.GPM.DPR.V9-20240130.20240801-S023810-E041123.059203.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2024214.0315.061.2024214152808.hdf",
+"MOD06_L2.A2024214.0320.061.2024214152822.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/214/MOD06_L2.A2024214.0315.061.2024214152808.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/214/MOD06_L2.A2024214.0320.061.2024214152822.hdf"
+],
+"ns": 33,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+95.8215,
+21.115
+],
+"origin_map": [
+-505.9,
+846.7
+],
+"bbox": [
+94.381,
+19.909,
+97.274,
+22.335
+],
+"fp_km": [
+5.55,
+4.9
+],
+"n_cells": 39,
+"n_cells_all": 39,
+"own_fp_pct": 100.0,
+"gap_km": 3.911,
+"cth_km": 7.796,
+"et_km": 3.885,
+"r": 0.61,
+"dbz_max": 34.5,
+"vza_med": 23.4,
+"vza_min": 21.1,
+"vza_max": 27.0,
+"parallax_med_km": 3.4,
+"lza_max": 18.3,
+"lcl_agl_km": 0.32,
+"lcl_loc": "cells",
+"era5_ll": [
+96.646,
+20.817
+],
+"t2m_c": 23.4,
+"td2m_c": 20.8,
+"metar": "VTCL",
+"metar_dist_km": 412.0,
+"metar_lcl_km": 0.125,
+"base_msl_km": 0.521,
+"share_pct": {
+"measured": 6.7,
+"blind": 8.0,
+"gap": 1.5,
+"inferred": 12.3,
+"modis_only": 71.4
+},
+"modis_cloud_cols": 605,
+"modis_cloud_echo_cols": 44,
+"cells": {
+"ll": [
+96.65,
+20.82
+],
+"dist_med_km": 369.0,
+"dist_max_km": 439.0,
+"tha_pct": 0.0,
+"sea_pct": 0.0,
+"nbr_pct": 100.0
+},
+"same_gpm_granule": [],
+"data_bytes": 35932,
+"bin_bytes": 26687,
+"n_runs": 163,
+"case3d": false
+},
+{
+"pair": "20240802_0222_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2567,
+"t_modis_utc": "2024-08-02 02:22:23",
+"t_modis_local": "2024-08-02 09:22",
+"t_dpr_utc": "2024-08-02 02:24:05",
+"t_dpr_local": "2024-08-02 09:24",
+"dt_min": -1.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240802-S015633-E032946.059218.V07C.HDF5",
+"gpm_orbit": "059218",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/215/2A.GPM.DPR.V9-20240130.20240802-S015633-E032946.059218.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2024215.0220.061.2024218201956.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/215/MOD06_L2.A2024215.0220.061.2024218201956.hdf"
+],
+"ns": 143,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+99.2144,
+14.8307
+],
+"origin_map": [
+-139.0,
+148.0
+],
+"bbox": [
+96.891,
+11.401,
+101.592,
+18.279
+],
+"fp_km": [
+5.54,
+4.9
+],
+"n_cells": 0,
+"n_cells_all": 0,
+"own_fp_pct": 100.0,
+"gap_km": null,
+"cth_km": null,
+"et_km": null,
+"r": null,
+"dbz_max": 46.2,
+"vza_med": null,
+"vza_min": null,
+"vza_max": null,
+"parallax_med_km": null,
+"lza_max": 18.3,
+"lcl_agl_km": 0.287,
+"lcl_loc": "bbox",
+"era5_ll": [
+99.24,
+14.84
+],
+"t2m_c": 25.4,
+"td2m_c": 23.1,
+"metar": "VTBD",
+"metar_dist_km": 179.0,
+"metar_lcl_km": 0.5,
+"base_msl_km": 0.357,
+"share_pct": {
+"measured": 72.2,
+"blind": 21.6,
+"gap": 6.2,
+"inferred": 0.0,
+"modis_only": 0.0
+},
+"modis_cloud_cols": 0,
+"modis_cloud_echo_cols": 0,
+"cells": null,
+"same_gpm_granule": [],
+"data_bytes": 358304,
+"bin_bytes": 229642,
+"n_runs": 23506,
+"case3d": false
+},
+{
+"pair": "20240822_0733_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-08-22 07:33:39",
+"t_modis_local": "2024-08-22 14:33",
+"t_dpr_utc": "2024-08-22 07:48:23",
+"t_dpr_local": "2024-08-22 14:48",
+"dt_min": -14.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240822-S064110-E081422.059530.V07C.HDF5",
+"gpm_orbit": "059530",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/235/2A.GPM.DPR.V9-20240130.20240822-S064110-E081422.059530.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024235.0730.061.2024235201026.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/235/MYD06_L2.A2024235.0730.061.2024235201026.hdf"
+],
+"ns": 153,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.9533,
+9.4667
+],
+"origin_map": [
+-167.2,
+-448.5
+],
+"bbox": [
+96.57,
+5.852,
+101.31,
+13.07
+],
+"fp_km": [
+5.49,
+4.91
+],
+"n_cells": 593,
+"n_cells_all": 604,
+"own_fp_pct": 97.4,
+"gap_km": 4.485,
+"cth_km": 10.061,
+"et_km": 5.576,
+"r": 0.29,
+"dbz_max": 60.2,
+"vza_med": 4.9,
+"vza_min": 0.2,
+"vza_max": 16.8,
+"parallax_med_km": 0.8,
+"lza_max": 18.3,
+"lcl_agl_km": 0.844,
+"lcl_loc": "cells",
+"era5_ll": [
+99.476,
+8.58
+],
+"t2m_c": 32.3,
+"td2m_c": 25.6,
+"metar": "VTSB",
+"metar_dist_km": 71.0,
+"metar_lcl_km": 1.5,
+"base_msl_km": 0.825,
+"share_pct": {
+"measured": 20.5,
+"blind": 2.3,
+"gap": 1.2,
+"inferred": 20.5,
+"modis_only": 55.5
+},
+"modis_cloud_cols": 6526,
+"modis_cloud_echo_cols": 678,
+"cells": {
+"ll": [
+99.51,
+8.55
+],
+"dist_med_km": 162.0,
+"dist_max_km": 413.0,
+"tha_pct": 81.3,
+"sea_pct": 13.3,
+"nbr_pct": 5.4
+},
+"same_gpm_granule": [
+"20240822_0735_aqua_central",
+"20240822_0736_aqua_north"
+],
+"data_bytes": 227457,
+"bin_bytes": 143007,
+"n_runs": 4611,
+"case3d": false
+},
+{
+"pair": "20240822_0735_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-08-22 07:35:35",
+"t_modis_local": "2024-08-22 14:35",
+"t_dpr_utc": "2024-08-22 07:47:29",
+"t_dpr_local": "2024-08-22 14:47",
+"dt_min": -11.9,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240822-S064110-E081422.059530.V07C.HDF5",
+"gpm_orbit": "059530",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/235/2A.GPM.DPR.V9-20240130.20240822-S064110-E081422.059530.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024235.0730.061.2024235201026.hdf",
+"MYD06_L2.A2024235.0735.061.2024235203959.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/235/MYD06_L2.A2024235.0730.061.2024235201026.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/235/MYD06_L2.A2024235.0735.061.2024235203959.hdf"
+],
+"ns": 66,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.6516,
+12.6375
+],
+"origin_map": [
+-308.0,
+-95.9
+],
+"bbox": [
+95.981,
+10.801,
+99.317,
+14.461
+],
+"fp_km": [
+5.5,
+4.9
+],
+"n_cells": 18,
+"n_cells_all": 50,
+"own_fp_pct": 57.6,
+"gap_km": 7.044,
+"cth_km": 9.849,
+"et_km": 2.806,
+"r": 0.24,
+"dbz_max": 39.2,
+"vza_med": 3.7,
+"vza_min": 0.2,
+"vza_max": 6.8,
+"parallax_med_km": 0.8,
+"lza_max": 18.1,
+"lcl_agl_km": 0.605,
+"lcl_loc": "cells",
+"era5_ll": [
+98.468,
+12.373
+],
+"t2m_c": 29.7,
+"td2m_c": 24.9,
+"metar": "VTBD",
+"metar_dist_km": 288.0,
+"metar_lcl_km": 1.5,
+"base_msl_km": 0.567,
+"share_pct": {
+"measured": 6.2,
+"blind": 3.5,
+"gap": 0.1,
+"inferred": 10.0,
+"modis_only": 80.3
+},
+"modis_cloud_cols": 1738,
+"modis_cloud_echo_cols": 55,
+"cells": {
+"ll": [
+98.02,
+12.71
+],
+"dist_med_km": 367.0,
+"dist_max_km": 392.0,
+"tha_pct": 0.0,
+"sea_pct": 66.7,
+"nbr_pct": 33.3
+},
+"same_gpm_granule": [
+"20240822_0733_aqua_south",
+"20240822_0736_aqua_north"
+],
+"data_bytes": 84066,
+"bin_bytes": 54214,
+"n_runs": 494,
+"case3d": false
+},
+{
+"pair": "20240822_0736_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-08-22 07:36:32",
+"t_modis_local": "2024-08-22 14:36",
+"t_dpr_utc": "2024-08-22 07:46:24",
+"t_dpr_local": "2024-08-22 14:46",
+"dt_min": -9.9,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20240822-S064110-E081422.059530.V07C.HDF5",
+"gpm_orbit": "059530",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/235/2A.GPM.DPR.V9-20240130.20240822-S064110-E081422.059530.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024235.0735.061.2024235203959.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/235/MYD06_L2.A2024235.0735.061.2024235203959.hdf"
+],
+"ns": 57,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.0256,
+16.4481
+],
+"origin_map": [
+-483.8,
+327.8
+],
+"bbox": [
+94.396,
+14.791,
+97.65,
+18.093
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 629,
+"n_cells_all": 629,
+"own_fp_pct": 100.0,
+"gap_km": 6.115,
+"cth_km": 11.931,
+"et_km": 5.816,
+"r": 0.04,
+"dbz_max": 54.2,
+"vza_med": 5.9,
+"vza_min": 0.3,
+"vza_max": 13.3,
+"parallax_med_km": 1.2,
+"lza_max": 18.2,
+"lcl_agl_km": 0.325,
+"lcl_loc": "cells",
+"era5_ll": [
+96.793,
+16.599
+],
+"t2m_c": 26.9,
+"td2m_c": 24.3,
+"metar": "VTCL",
+"metar_dist_km": 343.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 0.28,
+"share_pct": {
+"measured": 49.8,
+"blind": 10.9,
+"gap": 2.6,
+"inferred": 27.3,
+"modis_only": 9.4
+},
+"modis_cloud_cols": 1391,
+"modis_cloud_echo_cols": 706,
+"cells": {
+"ll": [
+96.79,
+16.6
+],
+"dist_med_km": 358.0,
+"dist_max_km": 441.0,
+"tha_pct": 0.0,
+"sea_pct": 59.8,
+"nbr_pct": 40.2
+},
+"same_gpm_granule": [
+"20240822_0733_aqua_south",
+"20240822_0735_aqua_central"
+],
+"data_bytes": 140424,
+"bin_bytes": 100893,
+"n_runs": 11241,
+"case3d": false
+},
+{
+"pair": "20241005_0738_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-10-05 07:38:15",
+"t_modis_local": "2024-10-05 14:38",
+"t_dpr_utc": "2024-10-05 07:41:11",
+"t_dpr_local": "2024-10-05 14:41",
+"dt_min": -2.9,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20241005-S071509-E084823.060210.V07C.HDF5",
+"gpm_orbit": "060210",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/279/2A.GPM.DPR.V9-20240130.20241005-S071509-E084823.060210.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024279.0735.061.2024297023537.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/279/MYD06_L2.A2024279.0735.061.2024297023537.hdf"
+],
+"ns": 155,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.9992,
+9.5543
+],
+"origin_map": [
+-162.3,
+-438.7
+],
+"bbox": [
+96.619,
+5.898,
+101.405,
+13.2
+],
+"fp_km": [
+5.52,
+4.9
+],
+"n_cells": 1492,
+"n_cells_all": 1567,
+"own_fp_pct": 89.6,
+"gap_km": 7.128,
+"cth_km": 13.196,
+"et_km": 6.068,
+"r": 0.31,
+"dbz_max": 54.8,
+"vza_med": 7.8,
+"vza_min": 0.2,
+"vza_max": 24.4,
+"parallax_med_km": 1.8,
+"lza_max": 18.2,
+"lcl_agl_km": 0.319,
+"lcl_loc": "cells",
+"era5_ll": [
+99.108,
+9.063
+],
+"t2m_c": 28.4,
+"td2m_c": 25.9,
+"metar": "VTSB",
+"metar_dist_km": 9.0,
+"metar_lcl_km": 0.125,
+"base_msl_km": 0.294,
+"share_pct": {
+"measured": 25.5,
+"blind": 5.9,
+"gap": 3.1,
+"inferred": 35.2,
+"modis_only": 30.2
+},
+"modis_cloud_cols": 7031,
+"modis_cloud_echo_cols": 1793,
+"cells": {
+"ll": [
+99.09,
+8.92
+],
+"dist_med_km": 178.0,
+"dist_max_km": 423.0,
+"tha_pct": 33.8,
+"sea_pct": 52.7,
+"nbr_pct": 13.5
+},
+"same_gpm_granule": [
+"20241005_0739_aqua_central"
+],
+"data_bytes": 286135,
+"bin_bytes": 185805,
+"n_runs": 12857,
+"case3d": false
+},
+{
+"pair": "20241005_0739_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-10-05 07:39:26",
+"t_modis_local": "2024-10-05 14:39",
+"t_dpr_utc": "2024-10-05 07:42:36",
+"t_dpr_local": "2024-10-05 14:42",
+"dt_min": -3.2,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20241005-S071509-E084823.060210.V07C.HDF5",
+"gpm_orbit": "060210",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/279/2A.GPM.DPR.V9-20240130.20241005-S071509-E084823.060210.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024279.0735.061.2024297023537.hdf",
+"MYD06_L2.A2024279.0740.061.2024297023503.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/279/MYD06_L2.A2024279.0735.061.2024297023537.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/279/MYD06_L2.A2024279.0740.061.2024297023503.hdf"
+],
+"ns": 158,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.0647,
+14.5157
+],
+"origin_map": [
+61.1,
+112.9
+],
+"bbox": [
+98.595,
+10.803,
+103.58,
+18.219
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 205,
+"n_cells_all": 443,
+"own_fp_pct": 88.1,
+"gap_km": 3.696,
+"cth_km": 9.187,
+"et_km": 5.491,
+"r": 0.37,
+"dbz_max": 47.8,
+"vza_med": 17.5,
+"vza_min": 8.9,
+"vza_max": 32.9,
+"parallax_med_km": 2.8,
+"lza_max": 18.3,
+"lcl_agl_km": 0.713,
+"lcl_loc": "cells",
+"era5_ll": [
+99.57,
+12.153
+],
+"t2m_c": 30.2,
+"td2m_c": 24.5,
+"metar": "VTBD",
+"metar_dist_km": 226.0,
+"metar_lcl_km": 1.375,
+"base_msl_km": 0.803,
+"share_pct": {
+"measured": 25.8,
+"blind": 4.5,
+"gap": 3.0,
+"inferred": 30.3,
+"modis_only": 36.4
+},
+"modis_cloud_cols": 5184,
+"modis_cloud_echo_cols": 487,
+"cells": {
+"ll": [
+99.69,
+12.81
+],
+"dist_med_km": 213.0,
+"dist_max_km": 311.0,
+"tha_pct": 72.7,
+"sea_pct": 12.7,
+"nbr_pct": 14.6
+},
+"same_gpm_granule": [
+"20241005_0738_aqua_south"
+],
+"data_bytes": 262192,
+"bin_bytes": 140462,
+"n_runs": 3318,
+"case3d": false
+},
+{
+"pair": "20241023_0311_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2567,
+"t_modis_utc": "2024-10-23 03:11:11",
+"t_modis_local": "2024-10-23 10:11",
+"t_dpr_utc": "2024-10-23 02:56:52",
+"t_dpr_local": "2024-10-23 09:56",
+"dt_min": 14.3,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20241023-S022811-E040121.060485.V07C.HDF5",
+"gpm_orbit": "060485",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/297/2A.GPM.DPR.V9-20240130.20241023-S022811-E040121.060485.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2024297.0310.061.2024297230729.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2024/297/MOD06_L2.A2024297.0310.061.2024297230729.hdf"
+],
+"ns": 142,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.5631,
+18.8811
+],
+"origin_map": [
+-317.5,
+598.3
+],
+"bbox": [
+95.181,
+15.478,
+100.012,
+22.303
+],
+"fp_km": [
+5.49,
+4.9
+],
+"n_cells": 131,
+"n_cells_all": 131,
+"own_fp_pct": 100.0,
+"gap_km": 1.006,
+"cth_km": 5.368,
+"et_km": 4.363,
+"r": 0.18,
+"dbz_max": 45.3,
+"vza_med": 27.6,
+"vza_min": 6.2,
+"vza_max": 34.3,
+"parallax_med_km": 2.4,
+"lza_max": 18.3,
+"lcl_agl_km": 0.378,
+"lcl_loc": "cells",
+"era5_ll": [
+96.276,
+16.955
+],
+"t2m_c": 29.1,
+"td2m_c": 26.1,
+"metar": "VTCL",
+"metar_dist_km": 373.0,
+"metar_lcl_km": 0.375,
+"base_msl_km": 0.961,
+"share_pct": {
+"measured": 7.5,
+"blind": 1.1,
+"gap": 0.1,
+"inferred": 3.0,
+"modis_only": 88.3
+},
+"modis_cloud_cols": 6448,
+"modis_cloud_echo_cols": 153,
+"cells": {
+"ll": [
+96.28,
+16.96
+],
+"dist_med_km": 391.0,
+"dist_max_km": 474.0,
+"tha_pct": 3.8,
+"sea_pct": 14.5,
+"nbr_pct": 81.7
+},
+"same_gpm_granule": [],
+"data_bytes": 184197,
+"bin_bytes": 115773,
+"n_runs": 889,
+"case3d": false
+},
+{
+"pair": "20241113_0726_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-11-13 07:26:13",
+"t_modis_local": "2024-11-13 14:26",
+"t_dpr_utc": "2024-11-13 07:38:33",
+"t_dpr_local": "2024-11-13 14:38",
+"dt_min": -12.3,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20241113-S063127-E080438.060812.V07C.HDF5",
+"gpm_orbit": "060812",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/318/2A.GPM.DPR.V9-20240130.20241113-S063127-E080438.060812.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024318.0725.061.2024318194650.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/318/MYD06_L2.A2024318.0725.061.2024318194650.hdf"
+],
+"ns": 139,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.4796,
+9.8536
+],
+"origin_map": [
+105.9,
+-405.5
+],
+"bbox": [
+99.211,
+6.526,
+103.724,
+13.17
+],
+"fp_km": [
+5.49,
+4.91
+],
+"n_cells": 27,
+"n_cells_all": 27,
+"own_fp_pct": 100.0,
+"gap_km": 0.003,
+"cth_km": 3.031,
+"et_km": 3.028,
+"r": -0.15,
+"dbz_max": 40.4,
+"vza_med": 5.1,
+"vza_min": 0.5,
+"vza_max": 17.5,
+"parallax_med_km": 0.2,
+"lza_max": 18.3,
+"lcl_agl_km": 0.407,
+"lcl_loc": "cells",
+"era5_ll": [
+102.82,
+8.209
+],
+"t2m_c": 27.7,
+"td2m_c": 24.5,
+"metar": "VTSB",
+"metar_dist_km": 416.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 0.387,
+"share_pct": {
+"measured": 2.8,
+"blind": 2.0,
+"gap": 0.0,
+"inferred": 1.1,
+"modis_only": 94.1
+},
+"modis_cloud_cols": 2927,
+"modis_cloud_echo_cols": 27,
+"cells": {
+"ll": [
+102.82,
+8.21
+],
+"dist_med_km": 395.0,
+"dist_max_km": 488.0,
+"tha_pct": 3.7,
+"sea_pct": 96.3,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20241113_0728_aqua_north"
+],
+"data_bytes": 178725,
+"bin_bytes": 109551,
+"n_runs": 115,
+"case3d": false
+},
+{
+"pair": "20241113_0728_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2567,
+"t_modis_utc": "2024-11-13 07:28:20",
+"t_modis_local": "2024-11-13 14:28",
+"t_dpr_utc": "2024-11-13 07:36:10",
+"t_dpr_local": "2024-11-13 14:36",
+"dt_min": -7.8,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20241113-S063127-E080438.060812.V07C.HDF5",
+"gpm_orbit": "060812",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2024/318/2A.GPM.DPR.V9-20240130.20241113-S063127-E080438.060812.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2024318.0725.061.2024318194650.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2024/318/MYD06_L2.A2024318.0725.061.2024318194650.hdf"
+],
+"ns": 144,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+97.9112,
+18.2311
+],
+"origin_map": [
+-279.9,
+526.1
+],
+"bbox": [
+95.445,
+14.81,
+100.324,
+21.645
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 351,
+"n_cells_all": 351,
+"own_fp_pct": 100.0,
+"gap_km": 0.66,
+"cth_km": 5.629,
+"et_km": 4.969,
+"r": 0.34,
+"dbz_max": 44.7,
+"vza_med": 27.3,
+"vza_min": 15.7,
+"vza_max": 33.4,
+"parallax_med_km": 2.6,
+"lza_max": 18.2,
+"lcl_agl_km": 0.99,
+"lcl_loc": "cells",
+"era5_ll": [
+97.2,
+19.898
+],
+"t2m_c": 28.6,
+"td2m_c": 20.7,
+"metar": "VTCL",
+"metar_dist_km": 302.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 1.468,
+"share_pct": {
+"measured": 33.3,
+"blind": 11.2,
+"gap": 0.3,
+"inferred": 10.2,
+"modis_only": 45.1
+},
+"modis_cloud_cols": 4422,
+"modis_cloud_echo_cols": 381,
+"cells": {
+"ll": [
+97.2,
+19.9
+],
+"dist_med_km": 289.0,
+"dist_max_km": 389.0,
+"tha_pct": 6.0,
+"sea_pct": 0.0,
+"nbr_pct": 94.0
+},
+"same_gpm_granule": [
+"20241113_0726_aqua_south"
+],
+"data_bytes": 200499,
+"bin_bytes": 122996,
+"n_runs": 2020,
+"case3d": false
+},
+{
+"pair": "20250112_0302_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2568,
+"t_modis_utc": "2025-01-12 03:02:08",
+"t_modis_local": "2025-01-12 10:02",
+"t_dpr_utc": "2025-01-12 02:48:24",
+"t_dpr_local": "2025-01-12 09:48",
+"dt_min": 13.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250112-S022300-E035614.061736.V07C.HDF5",
+"gpm_orbit": "061736",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/012/2A.GPM.DPR.V9-20240130.20250112-S022300-E035614.061736.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2025012.0300.061.2025012145115.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/012/MOD06_L2.A2025012.0300.061.2025012145115.hdf"
+],
+"ns": 50,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.9199,
+7.2803
+],
+"origin_map": [
+261.6,
+-691.6
+],
+"bbox": [
+101.432,
+5.748,
+104.419,
+8.827
+],
+"fp_km": [
+5.55,
+4.9
+],
+"n_cells": 68,
+"n_cells_all": 68,
+"own_fp_pct": 100.0,
+"gap_km": 1.783,
+"cth_km": 3.942,
+"et_km": 2.158,
+"r": 0.41,
+"dbz_max": 41.7,
+"vza_med": 33.2,
+"vza_min": 29.7,
+"vza_max": 35.8,
+"parallax_med_km": 2.3,
+"lza_max": 12.1,
+"lcl_agl_km": 0.41,
+"lcl_loc": "cells",
+"era5_ll": [
+102.329,
+6.777
+],
+"t2m_c": 26.1,
+"td2m_c": 22.8,
+"metar": "VTSB",
+"metar_dist_km": 437.0,
+"metar_lcl_km": 0.375,
+"base_msl_km": 0.401,
+"share_pct": {
+"measured": 7.8,
+"blind": 4.8,
+"gap": 0.1,
+"inferred": 6.8,
+"modis_only": 80.4
+},
+"modis_cloud_cols": 1113,
+"modis_cloud_echo_cols": 86,
+"cells": {
+"ll": [
+102.33,
+6.78
+],
+"dist_med_km": 436.0,
+"dist_max_km": 490.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [],
+"data_bytes": 58005,
+"bin_bytes": 41075,
+"n_runs": 375,
+"case3d": false
+},
+{
+"pair": "20250408_0235_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2568,
+"t_modis_utc": "2025-04-08 02:35:17",
+"t_modis_local": "2025-04-08 09:35",
+"t_dpr_utc": "2025-04-08 02:21:55",
+"t_dpr_local": "2025-04-08 09:21",
+"dt_min": 13.4,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250408-S015549-E032903.063064.V07C.HDF5",
+"gpm_orbit": "063064",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/098/2A.GPM.DPR.V9-20240130.20250408-S015549-E032903.063064.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2025098.0230.061.2025098133849.hdf",
+"MOD06_L2.A2025098.0235.061.2025098133904.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/098/MOD06_L2.A2025098.0230.061.2025098133849.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/098/MOD06_L2.A2025098.0235.061.2025098133904.hdf"
+],
+"ns": 147,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.0609,
+9.7573
+],
+"origin_map": [
+-263.7,
+-416.2
+],
+"bbox": [
+95.765,
+6.241,
+100.394,
+13.291
+],
+"fp_km": [
+5.54,
+4.9
+],
+"n_cells": 22,
+"n_cells_all": 22,
+"own_fp_pct": 100.0,
+"gap_km": 3.108,
+"cth_km": 8.471,
+"et_km": 5.364,
+"r": -0.16,
+"dbz_max": 41.8,
+"vza_med": 48.9,
+"vza_min": 47.1,
+"vza_max": 56.7,
+"parallax_med_km": 9.9,
+"lza_max": 18.3,
+"lcl_agl_km": 0.532,
+"lcl_loc": "cells",
+"era5_ll": [
+97.651,
+6.448
+],
+"t2m_c": 28.5,
+"td2m_c": 24.3,
+"metar": "VTSB",
+"metar_dist_km": 341.0,
+"metar_lcl_km": 0.75,
+"base_msl_km": 0.503,
+"share_pct": {
+"measured": 2.6,
+"blind": 0.7,
+"gap": 0.0,
+"inferred": 2.2,
+"modis_only": 94.4
+},
+"modis_cloud_cols": 3690,
+"modis_cloud_echo_cols": 25,
+"cells": {
+"ll": [
+97.65,
+6.45
+],
+"dist_med_km": 398.0,
+"dist_max_km": 463.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [],
+"data_bytes": 187276,
+"bin_bytes": 116153,
+"n_runs": 181,
+"case3d": false
+},
+{
+"pair": "20250425_0803_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-04-25 08:03:18",
+"t_modis_local": "2025-04-25 15:03",
+"t_dpr_utc": "2025-04-25 08:17:39",
+"t_dpr_local": "2025-04-25 15:17",
+"dt_min": -14.3,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250425-S071157-E084509.063330.V07C.HDF5",
+"gpm_orbit": "063330",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/115/2A.GPM.DPR.V9-20240130.20250425-S071157-E084509.063330.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025115.0800.061.2025115193559.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/115/MYD06_L2.A2025115.0800.061.2025115193559.hdf"
+],
+"ns": 144,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.7045,
+14.8079
+],
+"origin_map": [
+238.4,
+145.4
+],
+"bbox": [
+100.315,
+11.383,
+105.053,
+18.224
+],
+"fp_km": [
+5.49,
+4.9
+],
+"n_cells": 704,
+"n_cells_all": 709,
+"own_fp_pct": 87.6,
+"gap_km": 2.987,
+"cth_km": 11.132,
+"et_km": 8.145,
+"r": 0.51,
+"dbz_max": 51.2,
+"vza_med": 48.8,
+"vza_min": 40.8,
+"vza_max": 56.9,
+"parallax_med_km": 14.6,
+"lza_max": 18.3,
+"lcl_agl_km": 1.684,
+"lcl_loc": "cells",
+"era5_ll": [
+103.011,
+13.407
+],
+"t2m_c": 37.8,
+"td2m_c": 24.3,
+"metar": "VTBD",
+"metar_dist_km": 266.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 1.833,
+"share_pct": {
+"measured": 41.0,
+"blind": 0.9,
+"gap": 8.8,
+"inferred": 23.2,
+"modis_only": 26.1
+},
+"modis_cloud_cols": 6085,
+"modis_cloud_echo_cols": 794,
+"cells": {
+"ll": [
+103.02,
+13.4
+],
+"dist_med_km": 286.0,
+"dist_max_km": 472.0,
+"tha_pct": 43.9,
+"sea_pct": 0.1,
+"nbr_pct": 56.0
+},
+"same_gpm_granule": [
+"20250425_0804_aqua_north"
+],
+"data_bytes": 253104,
+"bin_bytes": 144396,
+"n_runs": 6300,
+"case3d": false
+},
+{
+"pair": "20250425_0804_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-04-25 08:04:15",
+"t_modis_local": "2025-04-25 15:04",
+"t_dpr_utc": "2025-04-25 08:16:30",
+"t_dpr_local": "2025-04-25 15:16",
+"dt_min": -12.2,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250425-S071157-E084509.063330.V07C.HDF5",
+"gpm_orbit": "063330",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/115/2A.GPM.DPR.V9-20240130.20250425-S071157-E084509.063330.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025115.0800.061.2025115193559.hdf",
+"MYD06_L2.A2025115.0805.061.2025115193710.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/115/MYD06_L2.A2025115.0800.061.2025115193559.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/115/MYD06_L2.A2025115.0805.061.2025115193710.hdf"
+],
+"ns": 147,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.9614,
+18.7703
+],
+"origin_map": [
+49.9,
+586.0
+],
+"bbox": [
+98.455,
+15.289,
+103.41,
+22.243
+],
+"fp_km": [
+5.5,
+4.9
+],
+"n_cells": 26,
+"n_cells_all": 134,
+"own_fp_pct": 79.5,
+"gap_km": 1.135,
+"cth_km": 7.039,
+"et_km": 5.904,
+"r": -0.3,
+"dbz_max": 44.0,
+"vza_med": 47.7,
+"vza_min": 37.8,
+"vza_max": 50.9,
+"parallax_med_km": 5.7,
+"lza_max": 16.6,
+"lcl_agl_km": 1.228,
+"lcl_loc": "cells",
+"era5_ll": [
+101.582,
+16.511
+],
+"t2m_c": 32.6,
+"td2m_c": 22.8,
+"metar": "VTCL",
+"metar_dist_km": 295.0,
+"metar_lcl_km": 2.125,
+"base_msl_km": 1.716,
+"share_pct": {
+"measured": 20.1,
+"blind": 1.3,
+"gap": 10.5,
+"inferred": 12.8,
+"modis_only": 55.3
+},
+"modis_cloud_cols": 4024,
+"modis_cloud_echo_cols": 152,
+"cells": {
+"ll": [
+101.51,
+18.99
+],
+"dist_med_km": 239.0,
+"dist_max_km": 314.0,
+"tha_pct": 46.2,
+"sea_pct": 0.0,
+"nbr_pct": 53.8
+},
+"same_gpm_granule": [
+"20250425_0803_aqua_central"
+],
+"data_bytes": 217273,
+"bin_bytes": 120188,
+"n_runs": 988,
+"case3d": false
+},
+{
+"pair": "20250610_0823_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-06-10 08:23:57",
+"t_modis_local": "2025-06-10 15:23",
+"t_dpr_utc": "2025-06-10 08:15:30",
+"t_dpr_local": "2025-06-10 15:15",
+"dt_min": 8.4,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250610-S074858-E092209.064041.V07C.HDF5",
+"gpm_orbit": "064041",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/161/2A.GPM.DPR.V9-20240130.20250610-S074858-E092209.064041.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025161.0820.061.2025162013221.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/161/MYD06_L2.A2025161.0820.061.2025162013221.hdf"
+],
+"ns": 66,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+96.2171,
+11.3767
+],
+"origin_map": [
+-463.1,
+-236.1
+],
+"bbox": [
+94.561,
+9.542,
+97.877,
+13.199
+],
+"fp_km": [
+5.5,
+4.9
+],
+"n_cells": 632,
+"n_cells_all": 632,
+"own_fp_pct": 100.0,
+"gap_km": 7.396,
+"cth_km": 12.853,
+"et_km": 5.457,
+"r": 0.34,
+"dbz_max": 46.6,
+"vza_med": 33.8,
+"vza_min": 23.3,
+"vza_max": 43.6,
+"parallax_med_km": 8.6,
+"lza_max": 18.1,
+"lcl_agl_km": 0.208,
+"lcl_loc": "cells",
+"era5_ll": [
+96.384,
+11.723
+],
+"t2m_c": 27.2,
+"td2m_c": 25.5,
+"metar": "VTSB",
+"metar_dist_km": 418.0,
+"metar_lcl_km": 0.5,
+"base_msl_km": 0.164,
+"share_pct": {
+"measured": 22.2,
+"blind": 7.1,
+"gap": 7.1,
+"inferred": 37.0,
+"modis_only": 26.6
+},
+"modis_cloud_cols": 2768,
+"modis_cloud_echo_cols": 800,
+"cells": {
+"ll": [
+96.38,
+11.72
+],
+"dist_med_km": 425.0,
+"dist_max_km": 541.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20250610_0825_aqua_central",
+"20250610_0826_aqua_north"
+],
+"data_bytes": 105696,
+"bin_bytes": 77274,
+"n_runs": 5106,
+"case3d": false
+},
+{
+"pair": "20250610_0825_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-06-10 08:25:52",
+"t_modis_local": "2025-06-10 15:25",
+"t_dpr_utc": "2025-06-10 08:16:43",
+"t_dpr_local": "2025-06-10 15:16",
+"dt_min": 9.2,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250610-S074858-E092209.064041.V07C.HDF5",
+"gpm_orbit": "064041",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/161/2A.GPM.DPR.V9-20240130.20250610-S074858-E092209.064041.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025161.0820.061.2025162013221.hdf",
+"MYD06_L2.A2025161.0825.061.2025162012921.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/161/MYD06_L2.A2025161.0820.061.2025162013221.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/161/MYD06_L2.A2025161.0825.061.2025162012921.hdf"
+],
+"ns": 104,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.01,
+15.6188
+],
+"origin_map": [
+-269.2,
+235.6
+],
+"bbox": [
+95.988,
+13.008,
+100.054,
+18.22
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 23,
+"n_cells_all": 495,
+"own_fp_pct": 54.8,
+"gap_km": 8.691,
+"cth_km": 13.767,
+"et_km": 5.076,
+"r": 0.01,
+"dbz_max": 45.1,
+"vza_med": 54.2,
+"vza_min": 43.3,
+"vza_max": 55.4,
+"parallax_med_km": 19.0,
+"lza_max": 18.2,
+"lcl_agl_km": 0.378,
+"lcl_loc": "cells",
+"era5_ll": [
+98.199,
+17.009
+],
+"t2m_c": 28.0,
+"td2m_c": 24.9,
+"metar": "VTBD",
+"metar_dist_km": 430.0,
+"metar_lcl_km": 1.375,
+"base_msl_km": 0.39,
+"share_pct": {
+"measured": 15.3,
+"blind": 6.2,
+"gap": 2.5,
+"inferred": 21.9,
+"modis_only": 54.0
+},
+"modis_cloud_cols": 4501,
+"modis_cloud_echo_cols": 575,
+"cells": {
+"ll": [
+99.17,
+15.81
+],
+"dist_med_km": 257.0,
+"dist_max_km": 389.0,
+"tha_pct": 60.9,
+"sea_pct": 26.1,
+"nbr_pct": 13.0
+},
+"same_gpm_granule": [
+"20250610_0823_aqua_south",
+"20250610_0826_aqua_north"
+],
+"data_bytes": 159786,
+"bin_bytes": 98526,
+"n_runs": 3398,
+"case3d": false
+},
+{
+"pair": "20250610_0826_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-06-10 08:26:49",
+"t_modis_local": "2025-06-10 15:26",
+"t_dpr_utc": "2025-06-10 08:17:32",
+"t_dpr_local": "2025-06-10 15:17",
+"dt_min": 9.3,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250610-S074858-E092209.064041.V07C.HDF5",
+"gpm_orbit": "064041",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/161/2A.GPM.DPR.V9-20240130.20250610-S074858-E092209.064041.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025161.0825.061.2025162012921.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/161/MYD06_L2.A2025161.0825.061.2025162012921.hdf"
+],
+"ns": 159,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+99.2966,
+18.521
+],
+"origin_map": [
+-130.1,
+558.3
+],
+"bbox": [
+96.744,
+14.796,
+101.914,
+22.238
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 2151,
+"n_cells_all": 2165,
+"own_fp_pct": 91.8,
+"gap_km": 5.144,
+"cth_km": 11.375,
+"et_km": 6.231,
+"r": 0.38,
+"dbz_max": 48.7,
+"vza_med": 58.1,
+"vza_min": 42.7,
+"vza_max": 65.2,
+"parallax_med_km": 19.5,
+"lza_max": 18.3,
+"lcl_agl_km": 0.825,
+"lcl_loc": "cells",
+"era5_ll": [
+99.447,
+19.537
+],
+"t2m_c": 30.0,
+"td2m_c": 23.4,
+"metar": "VTCL",
+"metar_dist_km": 140.0,
+"metar_lcl_km": 0.625,
+"base_msl_km": 1.368,
+"share_pct": {
+"measured": 28.9,
+"blind": 6.2,
+"gap": 4.0,
+"inferred": 33.7,
+"modis_only": 27.2
+},
+"modis_cloud_cols": 7663,
+"modis_cloud_echo_cols": 2433,
+"cells": {
+"ll": [
+99.45,
+19.55
+],
+"dist_med_km": 204.0,
+"dist_max_km": 400.0,
+"tha_pct": 47.7,
+"sea_pct": 0.2,
+"nbr_pct": 52.2
+},
+"same_gpm_granule": [
+"20250610_0823_aqua_south",
+"20250610_0825_aqua_central"
+],
+"data_bytes": 321559,
+"bin_bytes": 203016,
+"n_runs": 15672,
+"case3d": false
+},
+{
+"pair": "20250611_0724_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-06-11 07:24:18",
+"t_modis_local": "2025-06-11 14:24",
+"t_dpr_utc": "2025-06-11 07:32:49",
+"t_dpr_local": "2025-06-11 14:32",
+"dt_min": -8.5,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250611-S070655-E084006.064056.V07C.HDF5",
+"gpm_orbit": "064056",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/162/2A.GPM.DPR.V9-20240130.20250611-S070655-E084006.064056.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025162.0720.061.2025163000548.hdf",
+"MYD06_L2.A2025162.0725.061.2025163000638.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/162/MYD06_L2.A2025162.0720.061.2025163000548.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/162/MYD06_L2.A2025162.0725.061.2025163000638.hdf"
+],
+"ns": 138,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.6031,
+9.1338
+],
+"origin_map": [
+119.3,
+-485.5
+],
+"bbox": [
+99.372,
+5.826,
+103.854,
+12.43
+],
+"fp_km": [
+5.49,
+4.91
+],
+"n_cells": 367,
+"n_cells_all": 568,
+"own_fp_pct": 89.5,
+"gap_km": 7.468,
+"cth_km": 12.502,
+"et_km": 5.034,
+"r": 0.1,
+"dbz_max": 47.4,
+"vza_med": 44.4,
+"vza_min": 40.7,
+"vza_max": 60.1,
+"parallax_med_km": 12.3,
+"lza_max": 18.1,
+"lcl_agl_km": 0.298,
+"lcl_loc": "cells",
+"era5_ll": [
+102.575,
+11.122
+],
+"t2m_c": 27.8,
+"td2m_c": 25.4,
+"metar": "VTSB",
+"metar_dist_km": 435.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 0.281,
+"share_pct": {
+"measured": 20.4,
+"blind": 5.2,
+"gap": 3.5,
+"inferred": 21.8,
+"modis_only": 49.0
+},
+"modis_cloud_cols": 6328,
+"modis_cloud_echo_cols": 806,
+"cells": {
+"ll": [
+102.5,
+10.82
+],
+"dist_med_km": 360.0,
+"dist_max_km": 429.0,
+"tha_pct": 5.2,
+"sea_pct": 94.6,
+"nbr_pct": 0.3
+},
+"same_gpm_granule": [
+"20250611_0726_aqua_central"
+],
+"data_bytes": 221362,
+"bin_bytes": 145127,
+"n_runs": 7387,
+"case3d": false
+},
+{
+"pair": "20250611_0726_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-06-11 07:26:14",
+"t_modis_local": "2025-06-11 14:26",
+"t_dpr_utc": "2025-06-11 07:34:12",
+"t_dpr_local": "2025-06-11 14:34",
+"dt_min": -8.0,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250611-S070655-E084006.064056.V07C.HDF5",
+"gpm_orbit": "064056",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/162/2A.GPM.DPR.V9-20240130.20250611-S070655-E084006.064056.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025162.0725.061.2025163000638.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/162/MYD06_L2.A2025162.0725.061.2025163000638.hdf"
+],
+"ns": 133,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+103.627,
+14.0179
+],
+"origin_map": [
+338.1,
+57.6
+],
+"bbox": [
+101.381,
+10.816,
+105.905,
+17.21
+],
+"fp_km": [
+5.5,
+4.9
+],
+"n_cells": 1822,
+"n_cells_all": 1836,
+"own_fp_pct": 98.9,
+"gap_km": 7.428,
+"cth_km": 13.395,
+"et_km": 5.967,
+"r": 0.24,
+"dbz_max": 57.0,
+"vza_med": 34.6,
+"vza_min": 20.2,
+"vza_max": 45.6,
+"parallax_med_km": 9.1,
+"lza_max": 18.3,
+"lcl_agl_km": 0.665,
+"lcl_loc": "cells",
+"era5_ll": [
+103.517,
+13.245
+],
+"t2m_c": 29.5,
+"td2m_c": 24.2,
+"metar": "VTBD",
+"metar_dist_km": 324.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.774,
+"share_pct": {
+"measured": 30.2,
+"blind": 4.4,
+"gap": 2.2,
+"inferred": 42.9,
+"modis_only": 20.2
+},
+"modis_cloud_cols": 5592,
+"modis_cloud_echo_cols": 2126,
+"cells": {
+"ll": [
+103.53,
+13.25
+],
+"dist_med_km": 360.0,
+"dist_max_km": 470.0,
+"tha_pct": 19.6,
+"sea_pct": 12.7,
+"nbr_pct": 67.7
+},
+"same_gpm_granule": [
+"20250611_0724_aqua_south"
+],
+"data_bytes": 290090,
+"bin_bytes": 185942,
+"n_runs": 16334,
+"case3d": false
+},
+{
+"pair": "20250716_0847_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-07-16 08:47:23",
+"t_modis_local": "2025-07-16 15:47",
+"t_dpr_utc": "2025-07-16 08:51:02",
+"t_dpr_local": "2025-07-16 15:51",
+"dt_min": -3.6,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250716-S074353-E091706.064597.V07C.HDF5",
+"gpm_orbit": "064597",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/197/2A.GPM.DPR.V9-20240130.20250716-S074353-E091706.064597.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025197.0845.061.2025197202816.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/197/MYD06_L2.A2025197.0845.061.2025197202816.hdf"
+],
+"ns": 143,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.205,
+9.8075
+],
+"origin_map": [
+76.2,
+-410.6
+],
+"bbox": [
+98.904,
+6.398,
+103.482,
+13.206
+],
+"fp_km": [
+5.48,
+4.91
+],
+"n_cells": 0,
+"n_cells_all": 0,
+"own_fp_pct": 100.0,
+"gap_km": null,
+"cth_km": null,
+"et_km": null,
+"r": null,
+"dbz_max": 46.9,
+"vza_med": null,
+"vza_min": null,
+"vza_max": null,
+"parallax_med_km": null,
+"lza_max": 18.3,
+"lcl_agl_km": 0.436,
+"lcl_loc": "bbox",
+"era5_ll": [
+101.19,
+9.805
+],
+"t2m_c": 28.1,
+"td2m_c": 24.6,
+"metar": "VTSB",
+"metar_dist_km": 236.0,
+"metar_lcl_km": 0.875,
+"base_msl_km": 0.416,
+"share_pct": {
+"measured": 69.0,
+"blind": 19.4,
+"gap": 11.6,
+"inferred": 0.0,
+"modis_only": 0.0
+},
+"modis_cloud_cols": 0,
+"modis_cloud_echo_cols": 0,
+"cells": null,
+"same_gpm_granule": [],
+"data_bytes": 211516,
+"bin_bytes": 130117,
+"n_runs": 3601,
+"case3d": false
+},
+{
+"pair": "20250804_0312_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2568,
+"t_modis_utc": "2025-08-04 03:12:46",
+"t_modis_local": "2025-08-04 10:12",
+"t_dpr_utc": "2025-08-04 03:20:18",
+"t_dpr_local": "2025-08-04 10:20",
+"dt_min": -7.5,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250804-S021537-E034847.064887.V07C.HDF5",
+"gpm_orbit": "064887",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/216/2A.GPM.DPR.V9-20240130.20250804-S021537-E034847.064887.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2025216.0310.061.2025216191519.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/216/MOD06_L2.A2025216.0310.061.2025216191519.hdf"
+],
+"ns": 150,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.2794,
+18.2835
+],
+"origin_map": [
+-240.1,
+531.9
+],
+"bbox": [
+95.767,
+14.717,
+100.722,
+21.87
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 286,
+"n_cells_all": 288,
+"own_fp_pct": 85.2,
+"gap_km": 3.71,
+"cth_km": 9.104,
+"et_km": 5.394,
+"r": 0.48,
+"dbz_max": 35.4,
+"vza_med": 24.9,
+"vza_min": 16.0,
+"vza_max": 40.2,
+"parallax_med_km": 4.2,
+"lza_max": 18.3,
+"lcl_agl_km": 0.41,
+"lcl_loc": "cells",
+"era5_ll": [
+97.34,
+20.957
+],
+"t2m_c": 22.7,
+"td2m_c": 19.5,
+"metar": "VTCL",
+"metar_dist_km": 374.0,
+"metar_lcl_km": 0.875,
+"base_msl_km": 0.961,
+"share_pct": {
+"measured": 7.5,
+"blind": 4.0,
+"gap": 1.5,
+"inferred": 8.8,
+"modis_only": 78.2
+},
+"modis_cloud_cols": 6825,
+"modis_cloud_echo_cols": 342,
+"cells": {
+"ll": [
+97.34,
+20.96
+],
+"dist_med_km": 367.0,
+"dist_max_km": 435.0,
+"tha_pct": 1.4,
+"sea_pct": 0.0,
+"nbr_pct": 98.6
+},
+"same_gpm_granule": [
+"20250804_0313_terra_central",
+"20250804_0315_terra_south"
+],
+"data_bytes": 208504,
+"bin_bytes": 125935,
+"n_runs": 1667,
+"case3d": false
+},
+{
+"pair": "20250804_0313_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2568,
+"t_modis_utc": "2025-08-04 03:13:43",
+"t_modis_local": "2025-08-04 10:13",
+"t_dpr_utc": "2025-08-04 03:21:26",
+"t_dpr_local": "2025-08-04 10:21",
+"dt_min": -7.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250804-S021537-E034847.064887.V07C.HDF5",
+"gpm_orbit": "064887",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/216/2A.GPM.DPR.V9-20240130.20250804-S021537-E034847.064887.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2025216.0310.061.2025216191519.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/216/MOD06_L2.A2025216.0310.061.2025216191519.hdf"
+],
+"ns": 152,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.003,
+14.3389
+],
+"origin_map": [
+-53.7,
+93.3
+],
+"bbox": [
+97.56,
+10.726,
+102.39,
+17.97
+],
+"fp_km": [
+5.5,
+4.9
+],
+"n_cells": 2,
+"n_cells_all": 28,
+"own_fp_pct": 69.9,
+"gap_km": 0.463,
+"cth_km": 2.588,
+"et_km": 2.125,
+"r": null,
+"dbz_max": 35.4,
+"vza_med": 41.6,
+"vza_min": 41.6,
+"vza_max": 41.7,
+"parallax_med_km": 2.3,
+"lza_max": 13.6,
+"lcl_agl_km": 0.391,
+"lcl_loc": "cells",
+"era5_ll": [
+98.24,
+16.744
+],
+"t2m_c": 28.7,
+"td2m_c": 25.6,
+"metar": "VTBD",
+"metar_dist_km": 404.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.399,
+"share_pct": {
+"measured": 0.4,
+"blind": 0.3,
+"gap": 0.0,
+"inferred": 0.9,
+"modis_only": 98.3
+},
+"modis_cloud_cols": 6824,
+"modis_cloud_echo_cols": 29,
+"cells": {
+"ll": [
+98.44,
+15.74
+],
+"dist_med_km": 307.0,
+"dist_max_km": 307.0,
+"tha_pct": 0.0,
+"sea_pct": 0.0,
+"nbr_pct": 100.0
+},
+"same_gpm_granule": [
+"20250804_0312_terra_north",
+"20250804_0315_terra_south"
+],
+"data_bytes": 224638,
+"bin_bytes": 119713,
+"n_runs": 109,
+"case3d": false
+},
+{
+"pair": "20250804_0315_terra_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Terra",
+"year_be": 2568,
+"t_modis_utc": "2025-08-04 03:15:38",
+"t_modis_local": "2025-08-04 10:15",
+"t_dpr_utc": "2025-08-04 03:22:41",
+"t_dpr_local": "2025-08-04 10:22",
+"dt_min": -7.0,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250804-S021537-E034847.064887.V07C.HDF5",
+"gpm_orbit": "064887",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/216/2A.GPM.DPR.V9-20240130.20250804-S021537-E034847.064887.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2025216.0310.061.2025216191519.hdf",
+"MOD06_L2.A2025216.0315.061.2025216192300.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/216/MOD06_L2.A2025216.0310.061.2025216191519.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/216/MOD06_L2.A2025216.0315.061.2025216192300.hdf"
+],
+"ns": 136,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.8262,
+9.9672
+],
+"origin_map": [
+143.4,
+-392.8
+],
+"bbox": [
+99.593,
+6.678,
+104.025,
+13.274
+],
+"fp_km": [
+5.49,
+4.91
+],
+"n_cells": 141,
+"n_cells_all": 141,
+"own_fp_pct": 83.1,
+"gap_km": 1.97,
+"cth_km": 7.58,
+"et_km": 5.61,
+"r": 0.58,
+"dbz_max": 53.5,
+"vza_med": 64.4,
+"vza_min": 61.8,
+"vza_max": 65.1,
+"parallax_med_km": 13.8,
+"lza_max": 18.1,
+"lcl_agl_km": 0.35,
+"lcl_loc": "cells",
+"era5_ll": [
+101.971,
+8.669
+],
+"t2m_c": 27.5,
+"td2m_c": 24.7,
+"metar": "VTSB",
+"metar_dist_km": 314.0,
+"metar_lcl_km": 0.875,
+"base_msl_km": 0.331,
+"share_pct": {
+"measured": 16.6,
+"blind": 3.2,
+"gap": 1.6,
+"inferred": 3.2,
+"modis_only": 75.4
+},
+"modis_cloud_cols": 4558,
+"modis_cloud_echo_cols": 163,
+"cells": {
+"ll": [
+101.97,
+8.67
+],
+"dist_med_km": 294.0,
+"dist_max_km": 377.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20250804_0312_terra_north",
+"20250804_0313_terra_central"
+],
+"data_bytes": 189378,
+"bin_bytes": 120714,
+"n_runs": 2818,
+"case3d": false
+},
+{
+"pair": "20250901_0803_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-09-01 08:03:05",
+"t_modis_local": "2025-09-01 15:03",
+"t_dpr_utc": "2025-09-01 08:05:34",
+"t_dpr_local": "2025-09-01 15:05",
+"dt_min": -2.5,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250901-S073928-E091242.065323.V07C.HDF5",
+"gpm_orbit": "065323",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/244/2A.GPM.DPR.V9-20240130.20250901-S073928-E091242.065323.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025244.0800.061.2025244193020.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/244/MYD06_L2.A2025244.0800.061.2025244193020.hdf"
+],
+"ns": 146,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+98.102,
+9.7358
+],
+"origin_map": [
+-259.3,
+-418.6
+],
+"bbox": [
+95.793,
+6.263,
+100.434,
+13.197
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 1307,
+"n_cells_all": 1383,
+"own_fp_pct": 93.1,
+"gap_km": 6.79,
+"cth_km": 11.489,
+"et_km": 4.699,
+"r": -0.1,
+"dbz_max": 42.0,
+"vza_med": 30.5,
+"vza_min": 1.9,
+"vza_max": 42.0,
+"parallax_med_km": 7.2,
+"lza_max": 18.3,
+"lcl_agl_km": 0.201,
+"lcl_loc": "cells",
+"era5_ll": [
+97.829,
+8.405
+],
+"t2m_c": 26.5,
+"td2m_c": 24.9,
+"metar": "VTSB",
+"metar_dist_km": 166.0,
+"metar_lcl_km": 0.25,
+"base_msl_km": 0.172,
+"share_pct": {
+"measured": 20.1,
+"blind": 7.6,
+"gap": 2.5,
+"inferred": 34.5,
+"modis_only": 35.2
+},
+"modis_cloud_cols": 6990,
+"modis_cloud_echo_cols": 1686,
+"cells": {
+"ll": [
+97.77,
+8.36
+],
+"dist_med_km": 281.0,
+"dist_max_km": 442.0,
+"tha_pct": 11.6,
+"sea_pct": 84.5,
+"nbr_pct": 3.9
+},
+"same_gpm_granule": [
+"20250901_0804_aqua_central",
+"20250901_0805_aqua_north"
+],
+"data_bytes": 247642,
+"bin_bytes": 161664,
+"n_runs": 9440,
+"case3d": false
+},
+{
+"pair": "20250901_0804_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-09-01 08:04:17",
+"t_modis_local": "2025-09-01 15:04",
+"t_dpr_utc": "2025-09-01 08:06:58",
+"t_dpr_local": "2025-09-01 15:06",
+"dt_min": -2.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250901-S073928-E091242.065323.V07C.HDF5",
+"gpm_orbit": "065323",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/244/2A.GPM.DPR.V9-20240130.20250901-S073928-E091242.065323.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025244.0800.061.2025244193020.hdf",
+"MYD06_L2.A2025244.0805.061.2025244192840.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/244/MYD06_L2.A2025244.0800.061.2025244193020.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/244/MYD06_L2.A2025244.0805.061.2025244192840.hdf"
+],
+"ns": 152,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.1451,
+14.6346
+],
+"origin_map": [
+-38.4,
+126.2
+],
+"bbox": [
+97.724,
+11.045,
+102.61,
+18.215
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 465,
+"n_cells_all": 897,
+"own_fp_pct": 72.1,
+"gap_km": 3.781,
+"cth_km": 8.786,
+"et_km": 5.005,
+"r": 0.5,
+"dbz_max": 46.6,
+"vza_med": 18.4,
+"vza_min": 0.2,
+"vza_max": 30.8,
+"parallax_med_km": 1.8,
+"lza_max": 18.3,
+"lcl_agl_km": 0.863,
+"lcl_loc": "cells",
+"era5_ll": [
+100.722,
+16.073
+],
+"t2m_c": 32.4,
+"td2m_c": 25.5,
+"metar": "VTBD",
+"metar_dist_km": 240.0,
+"metar_lcl_km": 1.5,
+"base_msl_km": 0.924,
+"share_pct": {
+"measured": 20.5,
+"blind": 5.6,
+"gap": 2.9,
+"inferred": 20.6,
+"modis_only": 50.4
+},
+"modis_cloud_cols": 7121,
+"modis_cloud_echo_cols": 1026,
+"cells": {
+"ll": [
+101.31,
+15.94
+],
+"dist_med_km": 231.0,
+"dist_max_km": 376.0,
+"tha_pct": 86.5,
+"sea_pct": 1.9,
+"nbr_pct": 11.6
+},
+"same_gpm_granule": [
+"20250901_0803_aqua_south",
+"20250901_0805_aqua_north"
+],
+"data_bytes": 265349,
+"bin_bytes": 147778,
+"n_runs": 5722,
+"case3d": false
+},
+{
+"pair": "20250901_0805_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-09-01 08:05:59",
+"t_modis_local": "2025-09-01 15:05",
+"t_dpr_utc": "2025-09-01 08:07:58",
+"t_dpr_local": "2025-09-01 15:07",
+"dt_min": -2.0,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250901-S073928-E091242.065323.V07C.HDF5",
+"gpm_orbit": "065323",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/244/2A.GPM.DPR.V9-20240130.20250901-S073928-E091242.065323.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025244.0800.061.2025244193020.hdf",
+"MYD06_L2.A2025244.0805.061.2025244192840.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/244/MYD06_L2.A2025244.0800.061.2025244193020.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/244/MYD06_L2.A2025244.0805.061.2025244192840.hdf"
+],
+"ns": 139,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.6627,
+18.1091
+],
+"origin_map": [
+125.7,
+512.5
+],
+"bbox": [
+99.29,
+14.788,
+104.083,
+21.422
+],
+"fp_km": [
+5.53,
+4.9
+],
+"n_cells": 664,
+"n_cells_all": 941,
+"own_fp_pct": 73.7,
+"gap_km": 2.664,
+"cth_km": 7.511,
+"et_km": 4.847,
+"r": 0.49,
+"dbz_max": 46.6,
+"vza_med": 26.6,
+"vza_min": 3.0,
+"vza_max": 38.6,
+"parallax_med_km": 2.9,
+"lza_max": 18.3,
+"lcl_agl_km": 0.764,
+"lcl_loc": "cells",
+"era5_ll": [
+101.617,
+17.614
+],
+"t2m_c": 29.7,
+"td2m_c": 23.6,
+"metar": "VTCL",
+"metar_dist_km": 235.0,
+"metar_lcl_km": 0.25,
+"base_msl_km": 1.178,
+"share_pct": {
+"measured": 30.0,
+"blind": 7.9,
+"gap": 2.6,
+"inferred": 23.8,
+"modis_only": 35.7
+},
+"modis_cloud_cols": 5906,
+"modis_cloud_echo_cols": 1046,
+"cells": {
+"ll": [
+101.65,
+18.01
+],
+"dist_med_km": 251.0,
+"dist_max_km": 443.0,
+"tha_pct": 56.0,
+"sea_pct": 0.0,
+"nbr_pct": 44.0
+},
+"same_gpm_granule": [
+"20250901_0803_aqua_south",
+"20250901_0804_aqua_central"
+],
+"data_bytes": 248893,
+"bin_bytes": 142336,
+"n_runs": 6672,
+"case3d": false
+},
+{
+"pair": "20250920_0257_terra_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Terra",
+"year_be": 2568,
+"t_modis_utc": "2025-09-20 02:57:31",
+"t_modis_local": "2025-09-20 09:57",
+"t_dpr_utc": "2025-09-20 02:44:29",
+"t_dpr_local": "2025-09-20 09:44",
+"dt_min": 13.0,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250920-S021600-E034912.065613.V07C.HDF5",
+"gpm_orbit": "065613",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/263/2A.GPM.DPR.V9-20240130.20250920-S021600-E034912.065613.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2025263.0255.061.2025263210057.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/263/MOD06_L2.A2025263.0255.061.2025263210057.hdf"
+],
+"ns": 145,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+101.1893,
+18.1726
+],
+"origin_map": [
+74.5,
+519.6
+],
+"bbox": [
+98.792,
+14.707,
+103.653,
+21.657
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 177,
+"n_cells_all": 210,
+"own_fp_pct": 77.2,
+"gap_km": 4.272,
+"cth_km": 8.958,
+"et_km": 4.686,
+"r": 0.53,
+"dbz_max": 42.6,
+"vza_med": 38.1,
+"vza_min": 26.2,
+"vza_max": 45.7,
+"parallax_med_km": 7.3,
+"lza_max": 18.3,
+"lcl_agl_km": 0.297,
+"lcl_loc": "cells",
+"era5_ll": [
+101.34,
+18.189
+],
+"t2m_c": 26.2,
+"td2m_c": 23.8,
+"metar": "VTCL",
+"metar_dist_km": 194.0,
+"metar_lcl_km": 0.375,
+"base_msl_km": 0.728,
+"share_pct": {
+"measured": 5.4,
+"blind": 2.1,
+"gap": 1.3,
+"inferred": 6.8,
+"modis_only": 84.4
+},
+"modis_cloud_cols": 6907,
+"modis_cloud_echo_cols": 241,
+"cells": {
+"ll": [
+101.44,
+18.4
+],
+"dist_med_km": 221.0,
+"dist_max_km": 339.0,
+"tha_pct": 44.6,
+"sea_pct": 0.0,
+"nbr_pct": 55.4
+},
+"same_gpm_granule": [
+"20250920_0258_terra_central"
+],
+"data_bytes": 218750,
+"bin_bytes": 118995,
+"n_runs": 1063,
+"case3d": false
+},
+{
+"pair": "20250920_0258_terra_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Terra",
+"year_be": 2568,
+"t_modis_utc": "2025-09-20 02:58:28",
+"t_modis_local": "2025-09-20 09:58",
+"t_dpr_utc": "2025-09-20 02:43:31",
+"t_dpr_local": "2025-09-20 09:43",
+"dt_min": 14.9,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20250920-S021600-E034912.065613.V07C.HDF5",
+"gpm_orbit": "065613",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/263/2A.GPM.DPR.V9-20240130.20250920-S021600-E034912.065613.V07C.HDF5",
+"modis_granules": [
+"MOD06_L2.A2025263.0255.061.2025263210057.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD06_L2/2025/263/MOD06_L2.A2025263.0255.061.2025263210057.hdf"
+],
+"ns": 148,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+99.6857,
+14.7373
+],
+"origin_map": [
+-88.0,
+137.6
+],
+"bbox": [
+97.325,
+11.206,
+102.101,
+18.286
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 1293,
+"n_cells_all": 1336,
+"own_fp_pct": 80.5,
+"gap_km": 4.891,
+"cth_km": 9.874,
+"et_km": 4.983,
+"r": 0.36,
+"dbz_max": 45.9,
+"vza_med": 28.6,
+"vza_min": 19.4,
+"vza_max": 40.9,
+"parallax_med_km": 5.3,
+"lza_max": 18.3,
+"lcl_agl_km": 0.099,
+"lcl_loc": "cells",
+"era5_ll": [
+98.763,
+13.343
+],
+"t2m_c": 24.3,
+"td2m_c": 23.5,
+"metar": "VTBD",
+"metar_dist_km": 209.0,
+"metar_lcl_km": 0.625,
+"base_msl_km": 0.167,
+"share_pct": {
+"measured": 22.0,
+"blind": 8.7,
+"gap": 1.3,
+"inferred": 27.2,
+"modis_only": 40.8
+},
+"modis_cloud_cols": 7247,
+"modis_cloud_echo_cols": 1483,
+"cells": {
+"ll": [
+98.73,
+13.29
+],
+"dist_med_km": 317.0,
+"dist_max_km": 441.0,
+"tha_pct": 28.3,
+"sea_pct": 26.8,
+"nbr_pct": 44.9
+},
+"same_gpm_granule": [
+"20250920_0257_terra_north"
+],
+"data_bytes": 275482,
+"bin_bytes": 160752,
+"n_runs": 8944,
+"case3d": false
+},
+{
+"pair": "20251007_0822_aqua_north",
+"site": "north",
+"prov": "ลำปาง – เชียงใหม่",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-10-07 08:22:35",
+"t_modis_local": "2025-10-07 15:22",
+"t_dpr_utc": "2025-10-07 08:37:18",
+"t_dpr_local": "2025-10-07 15:37",
+"dt_min": -14.7,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20251007-S073242-E090556.065879.V07C.HDF5",
+"gpm_orbit": "065879",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/280/2A.GPM.DPR.V9-20240130.20251007-S073242-E090556.065879.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025280.0820.061.2025280193945.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/280/MYD06_L2.A2025280.0820.061.2025280193945.hdf"
+],
+"ns": 153,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+100.3994,
+18.6664
+],
+"origin_map": [
+-10.9,
+574.5
+],
+"bbox": [
+97.837,
+15.063,
+102.901,
+22.262
+],
+"fp_km": [
+5.5,
+4.9
+],
+"n_cells": 1235,
+"n_cells_all": 1235,
+"own_fp_pct": 100.0,
+"gap_km": 4.996,
+"cth_km": 11.376,
+"et_km": 6.38,
+"r": 0.14,
+"dbz_max": 51.2,
+"vza_med": 41.0,
+"vza_min": 27.6,
+"vza_max": 51.7,
+"parallax_med_km": 10.3,
+"lza_max": 18.3,
+"lcl_agl_km": 0.768,
+"lcl_loc": "cells",
+"era5_ll": [
+100.122,
+19.367
+],
+"t2m_c": 29.9,
+"td2m_c": 23.8,
+"metar": "VTCL",
+"metar_dist_km": 137.0,
+"metar_lcl_km": 1.0,
+"base_msl_km": 1.243,
+"share_pct": {
+"measured": 23.8,
+"blind": 4.8,
+"gap": 3.7,
+"inferred": 26.2,
+"modis_only": 41.5
+},
+"modis_cloud_cols": 7364,
+"modis_cloud_echo_cols": 1409,
+"cells": {
+"ll": [
+100.12,
+19.37
+],
+"dist_med_km": 218.0,
+"dist_max_km": 446.0,
+"tha_pct": 57.7,
+"sea_pct": 0.0,
+"nbr_pct": 42.3
+},
+"same_gpm_granule": [],
+"data_bytes": 280137,
+"bin_bytes": 166922,
+"n_runs": 9394,
+"case3d": false
+},
+{
+"pair": "20251011_0739_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-10-11 07:39:00",
+"t_modis_local": "2025-10-11 14:39",
+"t_dpr_utc": "2025-10-11 07:26:24",
+"t_dpr_local": "2025-10-11 14:26",
+"dt_min": 12.6,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20251011-S062042-E075356.065940.V07C.HDF5",
+"gpm_orbit": "065940",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/284/2A.GPM.DPR.V9-20240130.20251011-S062042-E075356.065940.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025284.0735.061.2025284194107.hdf",
+"MYD06_L2.A2025284.0740.061.2025284194411.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/284/MYD06_L2.A2025284.0735.061.2025284194107.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/284/MYD06_L2.A2025284.0740.061.2025284194411.hdf"
+],
+"ns": 141,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.9664,
+14.8397
+],
+"origin_map": [
+266.7,
+149.0
+],
+"bbox": [
+100.602,
+11.475,
+105.291,
+18.195
+],
+"fp_km": [
+5.5,
+4.9
+],
+"n_cells": 1198,
+"n_cells_all": 1198,
+"own_fp_pct": 100.0,
+"gap_km": 4.68,
+"cth_km": 10.166,
+"et_km": 5.485,
+"r": 0.42,
+"dbz_max": 51.3,
+"vza_med": 34.9,
+"vza_min": 21.9,
+"vza_max": 46.1,
+"parallax_med_km": 7.2,
+"lza_max": 18.3,
+"lcl_agl_km": 0.761,
+"lcl_loc": "cells",
+"era5_ll": [
+103.441,
+13.477
+],
+"t2m_c": 30.8,
+"td2m_c": 24.8,
+"metar": "VTBD",
+"metar_dist_km": 310.0,
+"metar_lcl_km": 1.25,
+"base_msl_km": 0.904,
+"share_pct": {
+"measured": 28.2,
+"blind": 5.9,
+"gap": 3.4,
+"inferred": 31.5,
+"modis_only": 30.9
+},
+"modis_cloud_cols": 6106,
+"modis_cloud_echo_cols": 1344,
+"cells": {
+"ll": [
+103.44,
+13.48
+],
+"dist_med_km": 335.0,
+"dist_max_km": 501.0,
+"tha_pct": 34.6,
+"sea_pct": 0.0,
+"nbr_pct": 65.4
+},
+"same_gpm_granule": [],
+"data_bytes": 261410,
+"bin_bytes": 152994,
+"n_runs": 8490,
+"case3d": false
+},
+{
+"pair": "20251120_0844_aqua_south",
+"site": "south",
+"prov": "สุราษฎร์ธานี",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-11-20 08:44:49",
+"t_modis_local": "2025-11-20 15:44",
+"t_dpr_utc": "2025-11-20 08:39:52",
+"t_dpr_local": "2025-11-20 15:39",
+"dt_min": 5.0,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20251120-S081400-E094713.066559.V07C.HDF5",
+"gpm_orbit": "066559",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/324/2A.GPM.DPR.V9-20240130.20251120-S081400-E094713.066559.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025324.0840.061.2025324193909.hdf",
+"MYD06_L2.A2025324.0845.061.2025324193649.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/324/MYD06_L2.A2025324.0840.061.2025324193909.hdf",
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/324/MYD06_L2.A2025324.0845.061.2025324193649.hdf"
+],
+"ns": 129,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+102.281,
+8.9636
+],
+"origin_map": [
+192.6,
+-504.4
+],
+"bbox": [
+100.121,
+5.839,
+104.457,
+12.077
+],
+"fp_km": [
+5.51,
+4.9
+],
+"n_cells": 2024,
+"n_cells_all": 2034,
+"own_fp_pct": 94.6,
+"gap_km": 9.094,
+"cth_km": 15.772,
+"et_km": 6.678,
+"r": 0.52,
+"dbz_max": 49.4,
+"vza_med": 60.7,
+"vza_min": 53.5,
+"vza_max": 65.2,
+"parallax_med_km": 28.4,
+"lza_max": 18.3,
+"lcl_agl_km": 0.234,
+"lcl_loc": "cells",
+"era5_ll": [
+101.787,
+7.546
+],
+"t2m_c": 26.3,
+"td2m_c": 24.4,
+"metar": "VTSB",
+"metar_dist_km": 340.0,
+"metar_lcl_km": 0.25,
+"base_msl_km": 0.219,
+"share_pct": {
+"measured": 34.5,
+"blind": 7.4,
+"gap": 0.9,
+"inferred": 46.4,
+"modis_only": 10.9
+},
+"modis_cloud_cols": 4314,
+"modis_cloud_echo_cols": 2193,
+"cells": {
+"ll": [
+101.78,
+7.54
+],
+"dist_med_km": 343.0,
+"dist_max_km": 483.0,
+"tha_pct": 8.2,
+"sea_pct": 91.7,
+"nbr_pct": 0.1
+},
+"same_gpm_granule": [
+"20251120_0846_aqua_central"
+],
+"data_bytes": 294268,
+"bin_bytes": 208516,
+"n_runs": 21476,
+"case3d": false
+},
+{
+"pair": "20251120_0846_aqua_central",
+"site": "central",
+"prov": "สระบุรี – นครนายก",
+"sat": "Aqua",
+"year_be": 2568,
+"t_modis_utc": "2025-11-20 08:46:44",
+"t_modis_local": "2025-11-20 15:46",
+"t_dpr_utc": "2025-11-20 08:41:06",
+"t_dpr_local": "2025-11-20 15:41",
+"dt_min": 5.6,
+"boost": "after",
+"gpm_granule": "2A.GPM.DPR.V9-20240130.20251120-S081400-E094713.066559.V07C.HDF5",
+"gpm_orbit": "066559",
+"gpm_version": "V07C",
+"gpm_url": "https://gpm1.gesdisc.eosdis.nasa.gov/data/GPM_L2/GPM_2ADPR.07/2025/324/2A.GPM.DPR.V9-20240130.20251120-S081400-E094713.066559.V07C.HDF5",
+"modis_granules": [
+"MYD06_L2.A2025324.0845.061.2025324193649.hdf"
+],
+"modis_urls": [
+"https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD06_L2/2025/324/MYD06_L2.A2025324.0845.061.2025324193649.hdf"
+],
+"ns": 98,
+"nr": 49,
+"z0_m": 0.0,
+"dz_m": 250.0,
+"nz": 81,
+"origin": [
+104.0756,
+13.3171
+],
+"origin_map": [
+386.6,
+-20.3
+],
+"bbox": [
+102.13,
+10.827,
+106.036,
+15.796
+],
+"fp_km": [
+5.52,
+4.9
+],
+"n_cells": 10,
+"n_cells_all": 10,
+"own_fp_pct": 100.0,
+"gap_km": 9.853,
+"cth_km": 14.378,
+"et_km": 4.525,
+"r": 0.4,
+"dbz_max": 32.6,
+"vza_med": 65.1,
+"vza_min": 64.9,
+"vza_max": 65.2,
+"parallax_med_km": 30.9,
+"lza_max": 16.7,
+"lcl_agl_km": 0.644,
+"lcl_loc": "cells",
+"era5_ll": [
+102.305,
+11.86
+],
+"t2m_c": 24.5,
+"td2m_c": 19.3,
+"metar": "VTBD",
+"metar_dist_km": 294.0,
+"metar_lcl_km": 1.125,
+"base_msl_km": 0.723,
+"share_pct": {
+"measured": 41.7,
+"blind": 14.2,
+"gap": 14.5,
+"inferred": 21.8,
+"modis_only": 7.8
+},
+"modis_cloud_cols": 35,
+"modis_cloud_echo_cols": 13,
+"cells": {
+"ll": [
+102.3,
+11.86
+],
+"dist_med_km": 326.0,
+"dist_max_km": 338.0,
+"tha_pct": 0.0,
+"sea_pct": 100.0,
+"nbr_pct": 0.0
+},
+"same_gpm_granule": [
+"20251120_0844_aqua_south"
+],
+"data_bytes": 130901,
+"bin_bytes": 78592,
+"n_runs": 352,
+"case3d": false
+}
+]
+}
